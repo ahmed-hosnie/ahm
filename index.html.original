@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">O
+K    <meta name="viewport" content="width=device-width, initial-scale=1.0">	
+    "
+    <!-- SEO Optimization -->
+    <title>كافيه فطوطة | تجربة استثنائية للقهوة والحلويات والمشروبات الطازجة</title>
+    <meta name="description" content="كافيه فطوطة في مدينة الخانكة يقدم لك أفضل أنواع القهوة التركية والفرنسية والمختصة، العصائر الطبيعية الطازجة، كوكتيل فطوطة الشهير، والميني بان كيك البلجيكي اللذيذ. اطلب الآن!">
+    <meta name="keywords" content="فطوطة, كافيه فطوطة, فطوطة الخانكة, ميني بان كيك, قهوة مختصة, عصائر فريش, كوكتيل فطوطة, كافيه الخانكة, مطعم الخانكة, قهوة تركي, آيس لاتيه">9
+5    <meta name="author" content="أحمد حسني">	
+    '
+#    <!-- Open Graph / Facebook -->4
+0    <meta property="og:type" content="website">\
+X    <meta property="og:url" content="https://www.facebook.com/fatoracafa?locale=ar_AR">}
+y    <meta property="og:title" content="كافيه فطوطة | المذاق الأصيل والقهوة الفاخرة">
+    <meta property="og:description" content="استمتع بألذ ميني بان كيك وأجود أنواع القهوة والعصائر الطازجة في الخانكة. تجربة مميزة بانتظارك!">=
+9    <meta property="og:image" content="assets/logo.jpg">
+
+    <!-- Twitter -->E
+A    <meta property="twitter:card" content="summary_large_image">
+~    <meta property="twitter:title" content="كافيه فطوطة | المذاق الأصيل والقهوة الفاخرة">
+    <meta property="twitter:description" content="استمتع بألذ ميني بان كيك وأجود أنواع القهوة والعصائر الطازجة في الخانكة. تجربة مميزة بانتظارك!">B
+>    <meta property="twitter:image" content="assets/logo.jpg">
+
+    <!-- Google Fonts -->D
+@    <link rel="preconnect" href="https://fonts.googleapis.com">M
+I    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">	
+    
+    <!-- Custom CSS -->1
+-    <link rel="stylesheet" href="style.css">
+0
+,    <!-- JSON-LD Structured Data Schema -->,
+(    <script type="application/ld+json">
+
+    {,
+(      "@context": "https://schema.org",'
+#      "@type": "CafeOrRestaurant",9
+5      "name": "كافيه فطوطة - Fatota Cafe",&
+"      "image": "assets/logo.jpg",E
+A      "url": "https://www.facebook.com/fatoracafa?locale=ar_AR",(
+$      "telephone": "+201100251208",
+      "priceRange": "$$",F
+B      "menu": "https://www.facebook.com/fatoracafa?locale=ar_AR",C
+?      "servesCuisine": "Dessert, Beverages, Coffee, Pancakes",
+      "address": {&
+"        "@type": "PostalAddress",A
+=        "streetAddress": "أمام مسجد أبومترد",P
+L        "addressLocality": "مدينة الخانكة, القليوبية",#
+        "addressCountry": "EG"
+	      },
+      "geo": {'
+#        "@type": "GeoCoordinates",#
+        "latitude": "30.2114",#
+        "longitude": "31.3681"
+	      },)
+%      "openingHoursSpecification": {2
+.        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "02:00"
+	      },
+      "sameAs": [@
+<        "https://www.facebook.com/fatoracafa?locale=ar_AR",5
+1        "https://www.instagram.com/fatota.cafe/"
+      ]
+
+    }
+    </script>
+</head>
+<body>
+,
+(    <!-- Loading Screen (Preloader) -->/
++    <div id="preloader" class="preloader">)
+%        <div class="loader-content">+
+'            <div class="logo-spinner">c
+_                <img src="assets/logo.jpg" alt="فطوطة كافيه" class="preloader-logo">
+            </div>C
+?            <h1 class="loader-text">فطوطة كافيه</h1>T
+P            <span class="loader-sub">مذاقٌ يبهج الحواس...</span>
+        </div>
+    </div>
+*
+&    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6" class="floating-whatsapp" target="_blank" aria-label="تواصل معنا عبر واتساب">Q
+M        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.755.002-2.61-1.01-5.063-2.85-6.907C16.643 2.1 14.224 1.1 11.72 1.1c-5.439 0-9.867 4.373-9.87 9.758 0 1.742.483 3.442 1.4 4.979l-.993 3.627 3.738-.968zm11.374-7.628c-.3-.15-1.774-.865-2.047-.964-.274-.1-.474-.15-.674.15-.2.3-.774.964-.95 1.163-.175.2-.35.224-.65.074-3.51-1.72-4.16-2.4-4.83-3.535-.175-.3-.018-.463.13-.61l.4-.46c.15-.176.2-.3.3-.5.1-.2.05-.375-.025-.526-.075-.15-.675-1.608-.925-2.203-.244-.582-.49-.5-.674-.51-.175-.007-.375-.01-.575-.01-.2 0-.525.075-.8.376-.275.3-1.05 1.012-1.05 2.47 0 1.456 1.075 2.862 1.225 3.06 1.425 1.807 3.325 3.166 6.22 4.29.69.268 1.225.428 1.64.56.69.217 1.32.187 1.815.113.55-.083 1.774-.716 2.024-1.408.25-.69.25-1.28.175-1.408-.075-.125-.275-.2-5.75-.35z"/>
+        </svg>;
+7        <span class="tooltip">اطلب الآن</span>
+	    </a>
+#
+    <!-- Navigation Header -->%
+!    <header class="main-header">5
+1        <div class="container navbar-container">&
+"            <!-- Logo Section -->.
+*            <a href="#home" class="logo">f
+b                <img src="assets/logo.jpg" alt="شعار كافيه فطوطة" class="logo-img">,
+(                <div class="logo-text">C
+?                    <span class="brand-name">فطوطة</span>H
+D                    <span class="brand-sub">CAFÉ & DESSERTS</span>
+                </div>
+            </a>
++
+'            <!-- Desktop Nav Links -->*
+&            <nav class="desktop-nav">
+                <ul>U
+Q                    <li><a href="#home" class="active">الرئيسية</a></li>M
+I                    <li><a href="#offers">أقوى العروض</a></li>A
+=                    <li><a href="#about">قصتنا</a></li>R
+N                    <li><a href="#signature">الأكثر طلباً</a></li>M
+I                    <li><a href="#menu">قائمة الطعام</a></li>I
+E                    <li><a href="#why-us">لماذا نحن</a></li>E
+A                    <li><a href="#gallery">المعرض</a></li>P
+L                    <li><a href="#reviews">آراء العملاء</a></li>H
+D                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+%
+!            <!-- CTA Buttons -->*
+&            <div class="nav-actions">
+                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%B9%D8%B6%20%D8%A7%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA" class="btn btn-secondary nav-order-btn" target="_blank">7
+3                    <span>اطلب الآن</span>]
+Y                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                    </svg>
+                </a>
+                3
+/                <!-- Toggle Hamburger Menu -->j
+f                <button class="hamburger-menu" id="hamburger-btn" aria-label="فتح القائمة">2
+.                    <span class="bar"></span>2
+.                    <span class="bar"></span>2
+.                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+$
+     <!-- Mobile Nav Overlay -->9
+5    <div class="mobile-nav-overlay" id="mobile-nav">-
+)        <div class="mobile-nav-content">
+{            <button class="close-mobile-nav" id="close-mobile-nav" aria-label="إغلاق القائمة">&times;</button>+
+'            <nav class="mobile-links">
+                <ul>F
+B                    <li><a href="#home">الرئيسية</a></li>M
+I                    <li><a href="#offers">أقوى العروض</a></li>A
+=                    <li><a href="#about">قصتنا</a></li>R
+N                    <li><a href="#signature">الأكثر طلباً</a></li>M
+I                    <li><a href="#menu">قائمة الطعام</a></li>I
+E                    <li><a href="#why-us">لماذا نحن</a></li>E
+A                    <li><a href="#gallery">المعرض</a></li>P
+L                    <li><a href="#reviews">آراء العملاء</a></li>H
+D                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>0
+,            <div class="mobile-nav-footer">=
+9                <p>تواصل معنا مباشرة:</p>1
+-                <div class="mobile-socials">p
+l                    <a href="tel:01100251208" class="call-icon" aria-label="اتصال هاتفي">📞</a>v
+r                    <a href="https://wa.me/201100251208" class="whatsapp-icon" aria-label="واتساب">💬</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+%
+!        <!-- 1. Hero Section -->5
+1        <section id="home" class="hero-section">i
+e            <div class="hero-bg-overlay" style="background-image: url('assets/hero-bg.png');"></div>2
+.            <div class="hero-gradient"></div>
+            7
+3            <div class="container hero-container">/
++                <div class="hero-content">@
+<                    <div class="premium-badge reveal-fade">?
+;                        <span class="gold-star">★</span>^
+Z                        <span>تجربة ضيافة ملكية في الخانكة</span>?
+;                        <span class="gold-star">★</span>
+                    </div>
+                    @
+<                    <h1 class="hero-title reveal-slide-up">7
+3                        فطوطة كافيه <br>z
+v                        <span class="gradient-text">مذاقٌ يجمع بين الأصالة والسعادة</span>
+                    </h1>
+                    >
+:                    <p class="hero-desc reveal-slide-up">
+                        دلل حواسك بأشهى الحلويات المبتكرة والمشروبات الطبيعية الطازجة، ونخبة القهوة العالمية الفاخرة. ننسج النكهات بكل حب لنهديك تجربة لا تُنسى في كل زيارة.
+                    </p>
+                    C
+?                    <div class="hero-actions reveal-slide-up">L
+H                        <a href="#menu" class="btn btn-primary btn-lg">R
+N                            <span>تصفح المنيو المتميز</span>!
+                        </a>
+                        <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D9%84%D8%A8" class="btn btn-secondary btn-lg" target="_blank">J
+F                            <span>اطلب عبر واتساب</span>!
+                        </a>
+                    </div>
+                </div>
+X
+T                <!-- Floating Interactive Widget (Featured mini pancakes offer) -->@
+<                <div class="hero-widget reveal-fade-right">8
+4                    <div class="widget-glass-card">Y
+U                        <div class="widget-badge">الأكثر طلباً 🔥</div>
+                        <img src="assets/pancakes-real.jpg" alt="ميني بان كيك فاخر" class="widget-img" loading="lazy">6
+2                        <div class="widget-info">K
+G                            <h3>ميني بان كيك فطوطة</h3>
+                            <p>هش، خفيف، ومغطى بألذ أنواع الشوكولاتة واللوتس والبستاشيو الطازج.</p><
+8                            <div class="widget-footer">[
+W                                <span class="widget-price">يبدأ من 35 EGP</span>k
+g                                <a href="#signature" class="widget-link">اكتشف الطعم ←</a>'
+#                            </div>#
+                        </div>
+                    </div>
+                </div>
+            </div>
+            B
+>            <!-- Elegant Section Divider Scroll Indicator -->/
++            <div class="scroll-indicator">J
+F                <a href="#offers" aria-label="انتقل لأسفل">1
+-                    <div class="mouse-icon">6
+2                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+L
+H        <!-- 1.5 Special Offers Section (العروض الخاصة) -->I
+E        <section id="offers" class="offers-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">\
+X                    <div class="section-subtitle">وفر أكثر مع فطوطة</div>b
+^                    <h2 class="section-title">العروض الخاصة والحصرية</h2>
+                    <p class="section-desc">أقوى العروض التوفيرية المحضرة خصيصاً لتمنحك وجبة متكاملة بأفضل سعر في الخانكة.</p>
+                </div>
+                4
+0                <div class="grid-2-col gap-lg">2
+.                    <!-- Offer 1: 100 EGP -->@
+<                    <div class="offer-card reveal-fade-up">[
+W                        <div class="offer-badge">عرض الـ 100 جنيه 🔥</div>>
+:                        <div class="offer-img-container">
+                            <img src="assets/offer-100.jpg" alt="عرض كريب بطاطس وميني بان كيك وعصير كنتالوب" class="offer-img" loading="lazy">#
+                        </div>8
+4                        <div class="offer-content">P
+L                            <h3>وجبة التوفير الذهبية</h3>
+                            <p class="offer-details-text">احصل على كريب بطاطس مقرمش ولذيذ + علبة ميني بان كيك هشة بصوص الشوكولاتة + عصير كنتالوب طبيعي منعش فريش.</p>?
+;                            <div class="offer-items-tags">V
+R                                <span class="tag">كريب بطاطس 🍟</span>Y
+U                                <span class="tag">ميني بان كيك 🥞</span>Z
+V                                <span class="tag">عصير كنتالوب 🍈</span>'
+#                            </div>;
+7                            <div class="offer-footer">>
+:                                <div class="offer-price">O
+K                                    <span class="price-val">100 EGP</span>O
+K                                    <span class="price-old">135 EGP</span>+
+'                                </div>
+                                <a href="#" class="btn btn-primary btn-order-wa" data-item="عرض التوفير 100 جنيه (كريب بطاطس + ميني بان كيك + عصير كنتالوب)" data-price="100">اطلب العرض الآن</a>'
+#                            </div>#
+                        </div>
+                    </div>
+2
+.                    <!-- Offer 2: 150 EGP -->@
+<                    <div class="offer-card reveal-fade-up">[
+W                        <div class="offer-badge">عرض الـ 150 جنيه 🔥</div>>
+:                        <div class="offer-img-container">
+                            <img src="assets/offer-150.jpg" alt="عرض كريب استربس وعصير فراولة وعصير كنتالوب" class="offer-img" loading="lazy">#
+                        </div>8
+4                        <div class="offer-content">N
+J                            <h3>وجبة الشبع والسعادة</h3>
+                            <p class="offer-details-text">احصل على كريب دجاج استربس مقرمش غني بالجبن والصلصات + عصير فراولة طبيعي فريش + عصير كنتالوب طبيعي فريش.</p>?
+;                            <div class="offer-items-tags">X
+T                                <span class="tag">كريب استربس 🍗</span>X
+T                                <span class="tag">عصير فراولة 🍓</span>Z
+V                                <span class="tag">عصير كنتالوب 🍈</span>'
+#                            </div>;
+7                            <div class="offer-footer">>
+:                                <div class="offer-price">O
+K                                    <span class="price-val">150 EGP</span>O
+K                                    <span class="price-old">195 EGP</span>+
+'                                </div>
+                                <a href="#" class="btn btn-primary btn-order-wa" data-item="عرض الشبع 150 جنيه (كريب استربس + عصير فراولة + عصير كنتالوب)" data-price="150">اطلب العرض الآن</a>'
+#                            </div>#
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+0
+,        <!-- 2. About The Brand Section -->G
+C        <section id="about" class="about-section section-padding">(
+$            <div class="container">:
+6                <div class="grid-2-col align-center">
+                    +
+'                    <!-- Text Side -->E
+A                    <div class="about-content reveal-fade-left">c
+_                        <div class="section-subtitle">شغف الجودة والتميز</div>g
+c                        <h2 class="section-title">حكايتنا في "فطوطة كافيه"</h2>
+                        =
+9                        <p class="about-text-highlight">
+                            بدأت قصتنا بشغف بسيط: تقديم لحظات من السعادة الحقيقية من خلال كوب قهوة مثالي وطبق حلويات يُصنع بحب ودقة.!
+                        </p>
+                        8
+4                        <p class="about-body-text">
+                            في قلب مدينة الخانكة، نلتزم في كافيه فطوطة بوضع معايير جديدة للضيافة. نختار حبوب البن بعناية فائقة، ونحضر الفواكه الطازجة يومياً، ونعتمد على أجود المكونات العالمية لنصنع عروضاً وحلويات مميزة تشعل الشغف وتسعد القلوب. نحن لا نقدم مجرد طعام ومشروبات، بل نوفر ملاذاً دافئاً تجمع فيه العائلات والأصدقاء لمشاركة أجمل الذكريات.!
+                        </p>
+                        9
+5                        <div class="about-features">>
+:                            <div class="about-feat-item">N
+J                                <div class="feat-icon-wrapper">🌱</div>*
+&                                <div>P
+L                                    <h4>مكونات طبيعية 100%</h4>
+~                                    <p>خالية من الألوان الاصطناعية والمواد الحافظة.</p>+
+'                                </div>'
+#                            </div>>
+:                            <div class="about-feat-item">N
+J                                <div class="feat-icon-wrapper">👑</div>*
+&                                <div>P
+L                                    <h4>خدمة ضيافة راقية</h4>v
+r                                    <p>فريقنا مدرب ليقدم لك أفضل خدمة تليق بك.</p>+
+'                                </div>'
+#                            </div>#
+                        </div>
+                    </div>
+B
+>                    <!-- Visual Side with Counter Widgets -->E
+A                    <div class="about-visual reveal-fade-right">>
+:                        <div class="about-image-wrapper">
+                            <img src="assets/drinks.png" alt="المشروبات اللذيذة في كافيه فطوطة" class="about-img" loading="lazy">?
+;                            <div class="about-badge-gold">H
+D                                <span class="badge-num">100%</span>Q
+M                                <span class="badge-lbl">حب وشغف</span>'
+#                            </div>#
+                        </div>
+                        5
+1                        <!-- Counters Layout -->8
+4                        <div class="counters-grid">;
+7                            <div class="counter-card">M
+I                                <span class="counter-number">800+</span>S
+O                                <p class="counter-label">عميل سعيد</p>'
+#                            </div>;
+7                            <div class="counter-card">O
+K                                <span class="counter-number">5,000+</span>^
+Z                                <p class="counter-label">كوب قهوة قدمناه</p>'
+#                            </div>;
+7                            <div class="counter-card">L
+H                                <span class="counter-number">4.8</span>[
+W                                <p class="counter-label">تقييم العملاء</p>'
+#                            </div>#
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+5
+1        <!-- 5. Signature Experience Section -->O
+K        <section id="signature" class="signature-section section-padding">:
+6            <div class="signature-bg-ornament"></div>(
+$            <div class="container">=
+9                <div class="section-header text-center">]
+Y                    <div class="section-subtitle">اللمسة الخاصة بنا</div>\
+X                    <h2 class="section-title">تجربة فطوطة الفريدة</h2>
+                    <p class="section-desc">أطباق ومشروبات حصرية ابتكرناها خصيصاً لتمنحك مذاقاً استثنائياً لن تجده في أي مكان آخر.</p>
+                </div>
+4
+0                <div class="grid-2-col gap-lg">
+                    @
+<                    <!-- Signature 1: Mini Pancakes Box -->D
+@                    <div class="signature-card reveal-fade-up">d
+`                        <div class="sig-badge">الأكثر طلباً ومبيعاً ⭐</div><
+8                        <div class="sig-img-container">
+                            <img src="assets/pancakes-real.jpg" alt="ميني بان كيك علبة مشكلة" class="sig-img" loading="lazy">#
+                        </div>6
+2                        <div class="sig-content">T
+P                            <h3>بوكس ميني بان كيك فطوطة</h3>5
+1                            <p class="sig-desc">
+                                وجبتنا الأسطورية الأشهر. علبة مليئة بقطع الميني بان كيك الهشة والطرية المغطاة بالكامل بأربعة أنواع صوص فاخرة: نوتيلا الحليب البلجيكية، زبدة الفستق الأخضر الغني، صوص اللوتس الدافئ، والشوكولاتة البيضاء مع بسكويت أوريو المطحون.%
+!                            </p><
+8                            <ul class="sig-highlights">[
+W                                <li>✨ صلصات بلجيكية فاخرة 100%</li>g
+c                                <li>🥞 قطع ميني هشة ومخبوزة بانتظام</li>p
+l                                <li>🍫 مزيج رائع يرضي جميع أذواق العائلة</li>&
+"                            </ul>9
+5                            <div class="sig-footer">o
+k                                <span class="sig-price">35 EGP <small>سعر البداية</small></span>
+                                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D9%8Sub%20%D8%A8%D8%A7%D9%86%20%D9%83%D9%8A%D9%83%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2" class="btn btn-secondary" target="_blank">اطلب الآن</a>'
+#                            </div>#
+                        </div>
+                    </div>
+;
+7                    <!-- Signature 2: Lotus Waffle -->D
+@                    <div class="signature-card reveal-fade-up">o
+k                        <div class="sig-badge theme-green">إبداع الوافل المميز 🧇</div><
+8                        <div class="sig-img-container">
+                            <img src="assets/waffle-real.jpg" alt="وافل اللوتس اللذيذ" class="sig-img" loading="lazy">#
+                        </div>6
+2                        <div class="sig-content">r
+n                            <h3>وافل فطوطة باللوتس والشوكولاتة البيضاء</h3>5
+1                            <p class="sig-desc">
+                                وافل بلجيكي مقرمش ومحمص بشكل مثالي، يقدم دافئاً ومغطى بخطوط سخية من زبدة اللوتس الأصلية وسيرب الشوكولاتة البيضاء الفاخرة، مع رشة سخية من بسكويت اللوتس المقرمش المطحون. تجربة غنية بالطاقة والدفء.%
+!                            </p><
+8                            <ul class="sig-highlights">{
+w                                <li>✨ وافل محمص ومقرمش من الخارج طري من الداخل</li>o
+k                                <li>🧇 شعار فطوطة المميز للجودة العالية</li>Z
+V                                <li>🍯 زبدة لوتس أصلية دافئة</li>&
+"                            </ul>9
+5                            <div class="sig-footer">g
+c                                <span class="sig-price">55 EGP <small>سعر خاص</small></span>
+                                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%88%D8%A7%D9%81%D9%84%20%D8%A7%D9%84%D9%84%D9%85%D8%AA%D8%B3%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2" class="btn btn-secondary" target="_blank">اطلب الوافل الآن</a>'
+#                            </div>#
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+.
+*        <!-- 3. Menu Showcase Section -->E
+A        <section id="menu" class="menu-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">`
+\                    <div class="section-subtitle">اختياراتنا الفاخرة</div>V
+R                    <h2 class="section-title">منيو فطوطة كافيه</h2>
+                    <p class="section-desc">تصفح قائمتنا الغنية بأفضل المشروبات والحلويات الساخنة والباردة المصنوعة خصيصاً لترضي ذوقك الرفيع.</p>
+                </div>
+5
+1                <!-- Category Filtering Tabs -->6
+2                <div class="menu-tabs-container">`
+\                    <button class="menu-tab-btn active" data-filter="all">الكل</button>o
+k                    <button class="menu-tab-btn" data-filter="hot-coffee">كوفى كورنر ☕</button>n
+j                    <button class="menu-tab-btn" data-filter="ice-coffee">آيس كوفي ❄️</button>p
+l                    <button class="menu-tab-btn" data-filter="juices">عصائر طبيعية 🍊</button>u
+q                    <button class="menu-tab-btn" data-filter="cocktails">كوكتيلات فريش 🍹</button>{
+w                    <button class="menu-tab-btn" data-filter="smoothies-yogurts">سموزي وزبادي 🍧</button>m
+i                    <button class="menu-tab-btn" data-filter="refreshment">الإنتعاش ⚡</button>h
+d                    <button class="menu-tab-btn" data-filter="pancakes">بان كيك 🥞</button>
+                </div>
+;
+7                <!-- Menu Search & Layout Switcher --><
+8                <div class="menu-controls reveal-fade">:
+6                    <div class="menu-search-wrapper">B
+>                        <span class="search-icon">🔍</span>
+                        <input type="text" id="menu-search" placeholder="ابحث عن مشروبك أو حلوى فطوطة المفضلة...">
+                    </div>
+                    9
+5                    <div class="menu-layout-toggle">U
+Q                        <span class="toggle-label">طريقة العرض:</span>9
+5                        <div class="toggle-buttons">
+                            <button id="view-grid-btn" class="toggle-btn active" aria-label="عرض شبكة البطاقات">M
+I                                <span class="toggle-btn-icon">㗊</span>G
+C                                <span>شبكة بطاقات</span>*
+&                            </button>
+{                            <button id="view-list-btn" class="toggle-btn" aria-label="عرض قائمة كلاسيكية">M
+I                                <span class="toggle-btn-icon">☰</span>M
+I                                <span>قائمة كلاسيكية</span>*
+&                            </button>#
+                        </div>
+                    </div>
+                </div>
+-
+)                <!-- Menu Cards Grid -->;
+7                <div class="menu-grid" id="menu-grid">
+                    6
+2                    <!-- CATEGORY: HOT COFFEE -->P
+L                    <div class="menu-item-card" data-category="hot-coffee">F
+B                        <div class="menu-item-price">60 EGP</div><
+8                        <div class="menu-item-details">M
+I                            <span class="menu-badge">مميز ⭐</span>A
+=                            <h3>اسبرسو فطوطة</h3>
+                            <p>خلطتنا السرية والفاخرة من حبوب البن الإيطالية المحمصة بدقة عالية لعشاق الإسبرسو المركز.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="اسبرسو فطوطة" data-price="60">اطلب الآن</a>#
+                        </div>
+                    </div>
+P
+L                    <div class="menu-item-card" data-category="hot-coffee">F
+B                        <div class="menu-item-price">20 EGP</div><
+8                        <div class="menu-item-details">D
+@                            <h3>قهوة تركي سنجل</h3>
+                            <p>بن تركي فاخر محضر على الرمال الساخنة بنكهة كلاسيكية غنية وقوام متناسق بوش مثالي.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة تركي سنجل" data-price="20">اطلب الآن</a>#
+                        </div>
+                    </div>
+P
+L                    <div class="menu-item-card" data-category="hot-coffee">F
+B                        <div class="menu-item-price">30 EGP</div><
+8                        <div class="menu-item-details">B
+>                            <h3>قهوة تركي دبل</h3>
+                            <p>جرعة مزدوجة من القهوة التركية الفاخرة للاستمتاع بتركيز أكبر ونكهة أصيلة تدوم طويلاً.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة تركي دبل" data-price="30">اطلب الآن</a>#
+                        </div>
+                    </div>
+P
+L                    <div class="menu-item-card" data-category="hot-coffee">F
+B                        <div class="menu-item-price">45 EGP</div><
+8                        <div class="menu-item-details">;
+7                            <h3>قهوة بندق</h3>
+                            <p>قهوة فرنسية ناعمة غنية بنكهة البندق الطبيعية الفاخرة لرائحة زكية ومذاق رائع.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة بندق" data-price="45">اطلب الآن</a>#
+                        </div>
+                    </div>
+P
+L                    <div class="menu-item-card" data-category="hot-coffee">F
+B                        <div class="menu-item-price">55 EGP</div><
+8                        <div class="menu-item-details">=
+9                            <h3>لاتيه لوتس</h3>
+                            <p>حليب مكثف دافئ مع طلقة إسبرسو وزبدة لوتس أصلية مغطاة بقطع البسكويت المقرمشة.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="لاتيه لوتس" data-price="55">اطلب الآن</a>#
+                        </div>
+                    </div>
+6
+2                    <!-- CATEGORY: ICE COFFEE -->P
+L                    <div class="menu-item-card" data-category="ice-coffee">G
+C                        <div class="menu-item-price">100 EGP</div><
+8                        <div class="menu-item-details">\
+X                            <span class="menu-badge">الأكثر فخامة ✨</span>L
+H                            <h3>آيس لاتيه تيراميسو</h3>
+                            <p>أعجوبة من القهوة الباردة الممزوجة بكريمة جبن التيراميسو الغنية، الكاكاو البلجيكي، والحليب البارد.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="آيس لاتيه تيراميسو" data-price="100">اطلب الآن</a>#
+                        </div>
+                    </div>
+P
+L                    <div class="menu-item-card" data-category="ice-coffee">F
+B                        <div class="menu-item-price">50 EGP</div><
+8                        <div class="menu-item-details">C
+?                            <h3>فرابيا كراميل</h3>
+                            <p>إسبرسو مثلج ومخفوق بالخلاط مع الكراميل والحليب الطازج، مغطى بطبقة كثيفة من الكريمة وسيرب الكراميل.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="فرابيا كراميل" data-price="50">اطلب الآن</a>#
+                        </div>
+                    </div>
+2
+.                    <!-- CATEGORY: JUICES -->L
+H                    <div class="menu-item-card" data-category="juices">F
+B                        <div class="menu-item-price">35 EGP</div><
+8                        <div class="menu-item-details">F
+B                            <h3>عصير مانجو فريش</h3>
+                            <p>عصير غني وكثيف محضر من ثمار المانجو الطبيعية الطازجة 100% بدون إضافات.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="عصير مانجو فريش" data-price="35">اطلب الآن</a>#
+                        </div>
+                    </div>
+L
+H                    <div class="menu-item-card" data-category="juices">F
+B                        <div class="menu-item-price">35 EGP</div><
+8                        <div class="menu-item-details">N
+J                            <h3>ليمون بالنعناع فريش</h3>
+                            <p>عصير ليمون حامض طازج معسور مع أوراق النعناع الأخضر والثلج المجروش.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="ليمون بالنعناع فريش" data-price="35">اطلب الآن</a>#
+                        </div>
+                    </div>
+5
+1                    <!-- CATEGORY: COCKTAILS -->O
+K                    <div class="menu-item-card" data-category="cocktails">F
+B                        <div class="menu-item-price">50 EGP</div><
+8                        <div class="menu-item-details">g
+c                            <span class="menu-badge">الكوكتيل الأسطوري 🔥</span>A
+=                            <h3>كوكتيل فطوطة</h3>
+                            <p>مزيج رائع من العصائر الطبيعية: المانجو، الموز، الفراولة، الكيوي، البرتقال، والتوت البري اللذيذ.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="كوكتيل فطوطة" data-price="50">اطلب الآن</a>#
+                        </div>
+                    </div>
+O
+K                    <div class="menu-item-card" data-category="cocktails">F
+B                        <div class="menu-item-price">50 EGP</div><
+8                        <div class="menu-item-details">E
+A                            <h3>فطوطة اسبيشيال</h3>
+                            <p>كوكتيل فطوطة الفاخر مع قطع الفواكه الطازجة والقشطة والعسل والمكسرات المقرمشة.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="فطوطة اسبيشيال" data-price="50">اطلب الآن</a>#
+                        </div>
+                    </div>
+?
+;                    <!-- CATEGORY: SMOOTHIES & YOGURTS -->W
+S                    <div class="menu-item-card" data-category="smoothies-yogurts">F
+B                        <div class="menu-item-price">60 EGP</div><
+8                        <div class="menu-item-details">X
+T                            <span class="menu-badge">خاص بفطوطة ⭐</span>?
+;                            <h3>زبادي فطوطة</h3>
+                            <p>زبادي طبيعي مخفوق ومزين بالفواكه المتنوعة والعسل الجبلي الصافي والمكسرات.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="زبادي فطوطة" data-price="60">اطلب الآن</a>#
+                        </div>
+                    </div>
+7
+3                    <!-- CATEGORY: REFRESHMENT -->Q
+M                    <div class="menu-item-card" data-category="refreshment">F
+B                        <div class="menu-item-price">45 EGP</div><
+8                        <div class="menu-item-details">=
+9                            <h3>هاواي منعش</h3>
+                            <p>شراب منعش وبارد يتكون من النعناع الطازج، الصودا الفوارة، وعصير الأناناس الطبيعي.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="هاواي" data-price="45">اطلب الآن</a>#
+                        </div>
+                    </div>
+Q
+M                    <div class="menu-item-card" data-category="refreshment">F
+B                        <div class="menu-item-price">45 EGP</div><
+8                        <div class="menu-item-details">;
+7                            <h3>بلو هاواي</h3>
+                            <p>مزيج غريب ورائع من شراب البلو كوراساو الأزرق المنعش، الصودا وعصير الأناناس والثلج.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="بلو هاواي" data-price="45">اطلب الآن</a>#
+                        </div>
+                    </div>
+Q
+M                    <div class="menu-item-card" data-category="refreshment">F
+B                        <div class="menu-item-price">45 EGP</div><
+8                        <div class="menu-item-details">7
+3                            <h3>صن شاين</h3>
+                            <p>مشروب الطاقة والانتعاش: سفن أب بارد مع النعناع، عصير الليمون، ولمسة من شراب الرمان الحلو.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="صن شاين" data-price="45">اطلب الآن</a>#
+                        </div>
+                    </div>
+Q
+M                    <div class="menu-item-card" data-category="refreshment">F
+B                        <div class="menu-item-price">65 EGP</div><
+8                        <div class="menu-item-details">V
+R                            <span class="menu-badge">طاقة قوية ⚡</span>>
+:                            <h3>ريد بول بلو</h3>
+                            <p>علبة ريد بول طاقة ممزوجة مع شراب البلو كوراساو المنعش وشريحة من البرتقال الطازج.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="ريد بول بلو" data-price="65">اطلب الآن</a>#
+                        </div>
+                    </div>
+4
+0                    <!-- CATEGORY: PANCAKES -->[
+W                    <div class="menu-item-card card-pancake" data-category="pancakes">Y
+U                        <div class="menu-item-price" id="price-nutella">35 EGP</div><
+8                        <div class="menu-item-details">]
+Y                            <span class="menu-badge">الأكثر طلباً 🔥</span>M
+I                            <h3>بان كيك نوتيلا فاخر</h3>
+                            <p>قطع ميني بان كيك ذهبية وهشة مغمورة بصلصة شوكولاتة نوتيلا الأصلية الغنية.</p>!
+                            ?
+;                            <!-- Portion/Size dropdown -->?
+;                            <div class="portion-selector">d
+`                                <label for="select-nutella">اختر عدد القطع:</label>
+                                <select id="select-nutella" class="pancake-select" data-prices='{"10": 35, "15": 50, "20": 65, "25": 80, "30": 95}' data-price-target="#price-nutella" data-btn-target="#btn-nutella" data-item-name="بان كيك نوتيلا">W
+S                                    <option value="10">10 قطع - 35 EGP</option>Y
+U                                    <option value="15">15 قطعة - 50 EGP</option>Y
+U                                    <option value="20">20 قطعة - 65 EGP</option>Y
+U                                    <option value="25">25 قطعة - 80 EGP</option>Y
+U                                    <option value="30">30 قطعة - 95 EGP</option>.
+*                                </select>'
+#                            </div>!
+                            
+                            <a href="#" id="btn-nutella" class="menu-item-order btn-order-wa" data-item="بان كيك نوتيلا - 10 قطع" data-price="35">اطلب الآن</a>#
+                        </div>
+                    </div>
+[
+W                    <div class="menu-item-card card-pancake" data-category="pancakes">W
+S                        <div class="menu-item-price" id="price-lotus">55 EGP</div><
+8                        <div class="menu-item-details">I
+E                            <h3>بان كيك لوتس لذيذ</h3>
+                            <p>قطع ميني بان كيك هشة مغطاة بزبدة لوتس أصلية دافئة وبسكويت لوتس مقرمش مطحون.</p>!
+                            ?
+;                            <!-- Portion/Size dropdown -->?
+;                            <div class="portion-selector">b
+^                                <label for="select-lotus">اختر عدد القطع:</label>
+                                <select id="select-lotus" class="pancake-select" data-prices='{"15": 55, "20": 70, "25": 85}' data-price-target="#price-lotus" data-btn-target="#btn-lotus" data-item-name="بان كيك لوتس">Y
+U                                    <option value="15">15 قطعة - 55 EGP</option>Y
+U                                    <option value="20">20 قطعة - 70 EGP</option>Y
+U                                    <option value="25">25 قطعة - 85 EGP</option>.
+*                                </select>'
+#                            </div>!
+                            
+                            <a href="#" id="btn-lotus" class="menu-item-order btn-order-wa" data-item="بان كيك لوتس - 15 قطعة" data-price="55">اطلب الآن</a>#
+                        </div>
+                    </div>
+[
+W                    <div class="menu-item-card card-pancake" data-category="pancakes">[
+W                        <div class="menu-item-price" id="price-pistachio">55 EGP</div><
+8                        <div class="menu-item-details">Q
+M                            <h3>بان كيك بستاشيو (فستق)</h3>
+                            <p>ميني بان كيك هش مغطى بكريمة الفستق الحلبي (البستاشيو) الفاخرة وقطع الفستق المطحونة.</p>!
+                            ?
+;                            <!-- Portion/Size dropdown -->?
+;                            <div class="portion-selector">f
+b                                <label for="select-pistachio">اختر عدد القطع:</label>
+                                <select id="select-pistachio" class="pancake-select" data-prices='{"15": 55, "20": 70, "25": 85, "30": 100}' data-price-target="#price-pistachio" data-btn-target="#btn-pistachio" data-item-name="بان كيك بستاشيو">Y
+U                                    <option value="15">15 قطعة - 55 EGP</option>Y
+U                                    <option value="20">20 قطعة - 70 EGP</option>Y
+U                                    <option value="25">25 قطعة - 85 EGP</option>Z
+V                                    <option value="30">30 قطعة - 100 EGP</option>.
+*                                </select>'
+#                            </div>!
+                            
+                            <a href="#" id="btn-pistachio" class="menu-item-order btn-order-wa" data-item="بان كيك بستاشيو - 15 قطعة" data-price="55">اطلب الآن</a>#
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+.
+*        <!-- 4. Why Customers Love Us -->I
+E        <section id="why-us" class="why-us-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">N
+J                    <div class="section-subtitle">سر نجاحنا</div>`
+\                    <h2 class="section-title">لماذا يعشقنا عملائنا؟</h2>
+                    <p class="section-desc">نهتم بكل التفاصيل الدقيقة لنمنحك تجربة تذوق وضيافة تتجاوز توقعاتك في كل مرة.</p>
+                </div>
+0
+,                <div class="features-grid">
+                    (
+$                    <!-- Feat 1 -->B
+>                    <div class="feature-card reveal-fade-up">>
+:                        <div class="feat-icon">🍀</div>J
+F                        <h3>مكونات طازجة وفاخرة</h3>
+                        <p>ننتقي خاماتنا بعناية فائقة، من حبوب البن المستوردة المعتمدة إلى الفواكه الطازجة المقطوعة يومياً في مطبخنا الخاص.</p>
+                    </div>
+(
+$                    <!-- Feat 2 -->b
+^                    <div class="feature-card reveal-fade-up" style="transition-delay: 0.1s;">>
+:                        <div class="feat-icon">🍳</div>B
+>                        <h3>تحضير فوري طازج</h3>
+                        <p>نبدأ في إعداد مشروبك المفضل أو وجبة البان كيك الخاصة بك فور تلقي طلبك لنضمن لك أقصى طعم لذيذ ومثالي.</p>
+                    </div>
+(
+$                    <!-- Feat 3 -->b
+^                    <div class="feature-card reveal-fade-up" style="transition-delay: 0.2s;">>
+:                        <div class="feat-icon">🛵</div>D
+@                        <h3>توصيل سريع ودقيق</h3>
+                        <p>خدمة توصيل سريعة تغطي مدينة الخانكة لنصلك بطلبك وهو في قمة حرارته وانتعاشه كأنك تتناوله داخل الكافيه.</p>
+                    </div>
+(
+$                    <!-- Feat 4 -->b
+^                    <div class="feature-card reveal-fade-up" style="transition-delay: 0.3s;">@
+<                        <div class="feat-icon">❤️</div>F
+B                        <h3>شغف إسعاد العملاء</h3>
+                        <p>رضا عملائنا هو هدفنا الأسمى. نستمع لملاحظاتكم بحب ونسعى دوماً لتقديم تجربة استثنائية تفوق توقعاتكم.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+4
+0        <!-- 6. Interactive Gallery Section -->K
+G        <section id="gallery" class="gallery-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">P
+L                    <div class="section-subtitle">متعة بصرية</div>V
+R                    <h2 class="section-title">معرض فطوطة كافيه</h2>
+                    <p class="section-desc">ألقِ نظرة على بعض لقطاتنا الإبداعية الشهية لمشروباتنا وحلوياتنا الفاخرة.</p>
+                </div>
+*
+&                <!-- Gallery Grid -->/
++                <div class="gallery-grid">
+                    J
+F                    <div class="gallery-item reveal-fade" id="gal-1">
+                        <img src="assets/pancakes-real.jpg" alt="ميني بان كيك مشكل نوتيلا ولوتس وفستق" loading="lazy">:
+6                        <div class="gallery-overlay">S
+O                            <span class="gallery-cat">حلويات 🥞</span>T
+P                            <h3>علبة ميني بان كيك مشكلة</h3>b
+^                            <button class="gallery-zoom-btn">تكبير الصورة</button>#
+                        </div>
+                    </div>
+J
+F                    <div class="gallery-item reveal-fade" id="gal-2">
+                        <img src="assets/drinks.png" alt="مشروبات فريش مخفوقة بالكريمة" loading="lazy">:
+6                        <div class="gallery-overlay">`
+\                            <span class="gallery-cat">مشروبات باردة 🍹</span>j
+f                            <h3>ميلك شيك شوكولاتة وفراولة بالكريمة</h3>b
+^                            <button class="gallery-zoom-btn">تكبير الصورة</button>#
+                        </div>
+                    </div>
+J
+F                    <div class="gallery-item reveal-fade" id="gal-3">w
+s                        <img src="assets/waffle-real.jpg" alt="وافل اللوتس الفاخر" loading="lazy">:
+6                        <div class="gallery-overlay">[
+W                            <span class="gallery-cat">حلويات  waffle 🧇</span>^
+Z                            <h3>وافل بلجيكي دافئ بصوص اللوتس</h3>b
+^                            <button class="gallery-zoom-btn">تكبير الصورة</button>#
+                        </div>
+                    </div>
+J
+F                    <div class="gallery-item reveal-fade" id="gal-4">z
+v                        <img src="assets/offer-100.jpg" alt="عرض الـ 100 جنيه الحصري" loading="lazy">:
+6                        <div class="gallery-overlay">V
+R                            <span class="gallery-cat">العروض 🏷️</span>O
+K                            <h3>بوستر عرض الـ 100 جنيه</h3>b
+^                            <button class="gallery-zoom-btn">تكبير الصورة</button>#
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+,
+(        <!-- Gallery Lightbox Modal -->R
+N        <div id="gallery-lightbox" class="lightbox-modal" aria-hidden="true"><
+8            <span class="lightbox-close">&times;</span>[
+W            <img class="lightbox-content" id="lightbox-img" alt="صورة مكبرة">2
+.            <div id="lightbox-caption"></div>
+        </div>
+
+:
+6        <!-- 7. Customer Reviews Section (Slider) -->K
+G        <section id="reviews" class="reviews-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">N
+J                    <div class="section-subtitle">قالوا عنا</div>`
+\                    <h2 class="section-title">آراء عملائنا الأوفياء</h2>
+                    <p class="section-desc">قصص وسعادة عملائنا الذين شاركونا تجربتهم المذهلة في كافيه فطوطة.</p>
+                </div>
+:
+6                <!-- Testimonial Slider Container -->?
+;                <div class="testimonial-slider-container">Q
+M                    <div class="testimonial-slider" id="testimonial-slider">
+                        .
+*                        <!-- Review 1 -->;
+7                        <div class="testimonial-card">O
+K                            <div class="testi-stars">★★★★★</div>7
+3                            <p class="testi-text">
+                                "بصراحة، الميني بان كيك عندهم حكاية تانية خالص! خفيف جداً وهش والشكولاتة البلجيكية طعمها أصلي وجميل. العصائر فريش بجد وخدمتهم سريعة جداً. كافيه فطوطة هو مكاني المفضل في الخانكة."%
+!                            </p>;
+7                            <div class="testi-author">V
+R                                <div class="testi-avatar">محمد شريف</div>@
+<                                <div class="testi-details">C
+?                                    <h4>محمد شريف</h4>X
+T                                    <span>عميل دائم - الخانكة</span>+
+'                                </div>'
+#                            </div>#
+                        </div>
+.
+*                        <!-- Review 2 -->;
+7                        <div class="testimonial-card">O
+K                            <div class="testi-stars">★★★★★</div>7
+3                            <p class="testi-text">
+                                "جربت آيس لاتيه تيراميسو وكوكتيل فطوطة الخاص، بصراحة طعم أسطوري ونظافة وتنسيق رائع. الكافيه نظيف جداً وتعامله راقي ويحترم الزبون. أنصح أي حد يزور الخانكة يجرب فطوطة فوراً."%
+!                            </p>;
+7                            <div class="testi-author">V
+R                                <div class="testi-avatar">سارة أحمد</div>@
+<                                <div class="testi-details">C
+?                                    <h4>سارة أحمد</h4>b
+^                                    <span>عاشقة القهوة - القليوبية</span>+
+'                                </div>'
+#                            </div>#
+                        </div>
+.
+*                        <!-- Review 3 -->;
+7                        <div class="testimonial-card">O
+K                            <div class="testi-stars">★★★★★</div>7
+3                            <p class="testi-text">
+                                "القهوة التركي على الرمل عندهم مظبوطة على الشعرة والوش تقيل وجميل. الأسعار مناسبة جداً مقارنة بالجودة المذهلة والتقديم الفاخر. الميني بان كيك باللوتس إدمان حقيقي!"%
+!                            </p>;
+7                            <div class="testi-author">V
+R                                <div class="testi-avatar">أحمد يوسف</div>@
+<                                <div class="testi-details">C
+?                                    <h4>أحمد يوسف</h4>\
+X                                    <span>مهندس ديكور - الخانكة</span>+
+'                                </div>'
+#                            </div>#
+                        </div>
+
+                    </div>
+8
+4                    <!-- Slider Navigation Dots -->C
+?                    <div class="slider-dots" id="slider-dots">L
+H                        <span class="dot active" data-slide="0"></span>E
+A                        <span class="dot" data-slide="1"></span>E
+A                        <span class="dot" data-slide="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+(
+$        <!-- 8. Contact Section -->K
+G        <section id="contact" class="contact-section section-padding">(
+$            <div class="container">=
+9                <div class="section-header text-center">P
+L                    <div class="section-subtitle">تواصل معنا</div>`
+\                    <h2 class="section-title">يسعدنا دائماً تواصلكم</h2>
+                    <p class="section-desc">تفضل بزيارتنا في موقعنا، أو اتصل بنا هاتفياً، أو راسلنا عبر واتساب لطلب الأوردرات.</p>
+                </div>
+B
+>                <div class="grid-2-col gap-lg align-stretch">
+                    >
+:                    <!-- Contact Info & Quick Actions -->J
+F                    <div class="contact-info-block reveal-fade-left">W
+S                        <h3 class="block-title">معلومات الاتصال</h3>
+                        <p class="block-desc">نحن هنا لخدمتك طوال أيام الأسبوع. لا تتردد في الاتصال.</p>
+                        ?
+;                        <div class="contact-details-list">;
+7                            <div class="contact-item">K
+G                                <span class="contact-icon">📍</span>*
+&                                <div>@
+<                                    <h4>عنواننا</h4>
+                                    <p>مدينة الخانكة - أمام مسجد أبومترد، القليوبية، مصر</p>+
+'                                </div>'
+#                            </div>
+;
+7                            <div class="contact-item">K
+G                                <span class="contact-icon">📞</span>*
+&                                <div>K
+G                                    <h4>أرقام التواصل</h4>,
+(                                    <p>[
+W                                        <a href="tel:01100251208">01100251208</a> <br>\
+X                                        <a href="tel:+201100251208">+20 11 00251208</a>-
+)                                    </p>+
+'                                </div>'
+#                            </div>
+;
+7                            <div class="contact-item">J
+F                                <span class="contact-icon">⏰</span>*
+&                                <div>G
+C                                    <h4>ساعات العمل</h4>
+{                                    <p>يومياً: من 9:00 صباحاً وحتى 2:00 بعد منتصف الليل</p>+
+'                                </div>'
+#                            </div>#
+                        </div>
+A
+=                        <!-- Styled Visual Map Container -->:
+6                        <div class="map-placeholder">9
+5                            <div class="map-mockup">B
+>                                <div class="map-pulse"></div>
+}                                <div class="map-tooltip">📍 كافيه فطوطة (أمام مسجد أبومترد)</div>'
+#                            </div>:
+6                            <div class="map-actions">
+                                <a href="https://maps.google.com/?q=مدينة+الخانكة+أمام+مسجد+أبومترد" target="_blank" class="btn btn-secondary btn-sm">افتح في خرائط Google 🗺️</a>'
+#                            </div>#
+                        </div>
+                    </div>
+?
+;                    <!-- Glassmorphic Interactive Form -->K
+G                    <div class="contact-form-block reveal-fade-right">_
+[                        <h3 class="block-title">أرسل لنا رسالة سريعة</h3>
+                        J
+F                        <form id="contact-form" class="contact-form">9
+5                            <div class="form-group">]
+Y                                <label for="form-name">الاسم الكريم *</label>
+{                                <input type="text" id="form-name" required placeholder="أدخل اسمك بالكامل">'
+#                            </div>!
+                            
+
+9
+5                            <div class="form-group">c
+_                                <label for="form-message">رسالتك أو طلبك *</label>
+                                <textarea id="form-message" rows="4" required placeholder="ما الذي ترغب في الاستفسار عنه أو طلبه؟"></textarea>'
+#                            </div>
+Y
+U                            <button type="submit" class="btn btn-primary btn-block">_
+[                                <span>إرسال الرسالة عبر واتساب</span>i
+e                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">Z
+V                                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>+
+'                                </svg>*
+&                            </button>$
+                         </form>
+                        `
+\                        <div class="form-status" id="form-status" aria-live="polite"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+#
+    <!-- 9. Footer Section -->%
+!    <footer class="main-footer">0
+,        <div class="container footer-grid">
+            &
+"            <!-- Brand Column -->3
+/            <div class="footer-col brand-col">.
+*                <div class="footer-logo">~
+z                    <img src="assets/logo.jpg" alt="شعار كافيه فطوطة الفاخر" class="footer-logo-img">7
+3                    <h3>فطوطة كافيه</h3>
+                </div>2
+.                <p class="footer-about-text">
+                    كافيه فطوطة هو وجهتك الفاخرة للحلويات والمشروبات والقهوة المختصة في مدينة الخانكة. نهتم بأدق التفاصيل لنصنع لك تجربة فريدة.
+                </p>6
+2                <div class="footer-social-links">
+                    <a href="https://www.facebook.com/fatoracafa?locale=ar_AR" target="_blank" aria-label="رابط الفيسبوك">a
+]                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/>#
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/fatota.cafe/" target="_blank" aria-label="رابط الإنستغرام">a
+]                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>#
+                        </svg>
+                    </a>
+                </div>
+            </div>
+1
+-            <!-- Quick Navigation Column -->3
+/            <div class="footer-col links-col">3
+/                <h3>روابط سريعة</h3>
+                <ul>F
+B                    <li><a href="#home">الرئيسية</a></li>M
+I                    <li><a href="#offers">أقوى العروض</a></li>R
+N                    <li><a href="#about">قصتنا وتاريخنا</a></li>T
+P                    <li><a href="#signature">العروض الخاصة</a></li>\
+X                    <li><a href="#menu">قائمة الطعام (المنيو)</a></li>Q
+M                    <li><a href="#why-us">لماذا تختارنا</a></li>L
+H                    <li><a href="#gallery">معرض الصور</a></li>V
+R                    <li><a href="#contact">الموقع والاتصال</a></li>
+                </ul>
+            </div>
++
+'            <!-- Newsletter Column -->8
+4            <div class="footer-col newsletter-col">:
+6                <h3>اشترك في عروضنا</h3>
+                <p>سجل بريدك الإلكتروني لتكون أول من يعرف بالخصومات والعروض الجديدة والحلويات الحصرية.</p>
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('شكراً لاشتراكك في قائمة عروض فطوطة!'); this.reset();">
+                    <input type="email" required placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">B
+>                    <button type="submit">اشترك</button>
+                </form>
+            </div>
+
+        </div>
+	        
+        <!-- Divider -->(
+$        <hr class="footer-divider">
+=
+9        <!-- Website Developed By (Ahmed Hosny Card) -->6
+2        <div class="container developer-section">6
+2            <div class="dev-card reveal-fade-up">8
+4                <div class="dev-badge-shine"></div>-
+)                <div class="dev-header">9
+5                    <div class="dev-avatar">AH</div>6
+2                    <div class="dev-title-block">P
+L                        <span class="dev-label">Website Developed By</span>B
+>                        <h4 class="dev-name">Ahmed Hosny</h4>V
+R                        <span class="dev-title">Professional Web Developer</span>
+                    </div>=
+9                    <div class="dev-badge">PRO DEV</div>
+                </div>
+                )
+%                <p class="dev-desc">
+                    مطور مواقع وتطبيقات ويب محترف متخصص في تصميم وتطوير مواقع المطاعم والكافيهات الفاخرة وزيادة المبيعات عبر تجارب مستخدم ذكية وسريعة.
+                </p>
+.
+*                <div class="dev-actions">
+                    <a href="https://wa.me/201029352884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%ED%D9%85%D8%B3%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D9%8A%D8%A8" class="dev-btn dev-btn-whatsapp" target="_blank">X
+T                        <span>💬 راسل المطور عبر واتساب</span>
+                    </a>P
+L                    <a href="tel:01029352884" class="dev-btn dev-btn-call">S
+O                        <span>📞 اتصل بالمطور: 01029352884</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->4
+0        <div class="footer-bottom text-center">
+            <p>&copy; 2026 كافيه فطوطة. جميع الحقوق محفوظة. تم التطوير بكل حب لصالح كافيه فطوطة.</p>
+        </div>
+    </footer>
+-
+)    <!-- 13. Smart Chatbot Assistant -->?
+;    <div id="chatbot-container" class="chatbot-container">,
+(        <!-- Chatbot Button Trigger -->p
+l        <button id="chatbot-trigger" class="chatbot-trigger" aria-label="مساعد فطوطة الذكي">?
+;            <span class="chatbot-trigger-icon">🤖</span>[
+W            <span class="chatbot-tooltip">مساعد فطوطة الذكي 🤖</span>4
+0            <span class="chatbot-pulse"></span>
+        </button>
+$
+         <!-- Chatbot Window -->P
+L        <div id="chatbot-window" class="chatbot-window" aria-hidden="true"> 
+            <!-- Header -->-
+)            <div class="chatbot-header">6
+2                <div class="chatbot-header-info">u
+q                    <img src="assets/logo.jpg" alt="شعار مساعد فطوطة" class="chatbot-header-logo">
+                    <div>F
+B                        <h3>مساعد فطوطة الذكي</h3>U
+Q                        <span class="chatbot-status">نشط الآن 🟢</span>
+                    </div>
+                </div>
+{                <button id="chatbot-close" class="chatbot-close" aria-label="إغلاق المحادثة">&times;</button>
+            </div>
+-
+)            <!-- Body (Message Area) -->=
+9            <div id="chatbot-body" class="chatbot-body">U
+Q                <!-- Messages will be dynamically appended here by script.js -->
+            </div>
+7
+3            <!-- Quick Reply Buttons Container -->O
+K            <div id="chatbot-quick-replies" class="chatbot-quick-replies">;
+7                <!-- Quick replies will be dynamic -->
+            </div>
+-
+)            <!-- Footer (Input Area) -->-
+)            <div class="chatbot-footer">
+                <input type="text" id="chatbot-input" placeholder="اكتب رسالتك هنا..." aria-label="كتابة رسالة للشات بوت">k
+g                <button id="chatbot-send" class="chatbot-send" aria-label="إرسال الرسالة">]
+Y                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">N
+J                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->*
+&    <script src="script.js"></script>
+</body>
+</html>

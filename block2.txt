@@ -1,0 +1,404 @@
+    // 13. AI Chatbot - فطوطة بوت 🤖
+    // ==========================================================================
+    const chatbotToggle  = document.getElementById('chatbot-trigger');
+    const chatbotWindow  = document.getElementById('chatbot-window');
+    const chatbotClose   = document.getElementById('chatbot-close');
+    const chatbotMessages= document.getElementById('chatbot-body');
+    const chatbotInput   = document.getElementById('chatbot-input');
+    const chatbotSend    = document.getElementById('chatbot-send');
+
+    if (chatbotToggle && chatbotWindow) {
+        // ── Full menu knowledge base ───────────────────────────
+        const menuDB = [
+    {name:"فروت سلاط قسم",price:"60",cat:"فروت سلاط",concept:"sweet"},
+    {name:"فروت سلاط فطوطة",price:"60",cat:"فروت سلاط",concept:"sweet"},
+    {name:"فخفاخينا",price:"75",cat:"فروت سلاط",concept:"sweet"},
+    {name:"قنبله",price:"75",cat:"فروت سلاط",concept:"sweet"},
+    {name:"مانجو قطع",price:"60",cat:"فروت سلاط",concept:"sweet"},
+    {name:"قهوة تركي",price:"20",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"قهوة تركي دبل",price:"35",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"قهوة فرنساوي",price:"35",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"قهوة بندق",price:"45",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"نسكافية بلاك",price:"25",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"نسكافيه بحليب",price:"45",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كوفي ميكس",price:"25",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"إسبرسو",price:"30",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"إسبرسو دابل",price:"45",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"إسبرسو فطوطة",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"ميكاتو سنجل",price:"45",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"ميكاتو دابل",price:"65",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كومبانه سنجل",price:"45",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كومبانه دابل",price:"65",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"لاتيه",price:"50",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كابتشينو",price:"55",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"موكا",price:"55",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"وايت موكا",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"فلات وايت",price:"55",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"بينا باتر",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كورتادو",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"لاتيه لوتس",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"لاتيه نوتيلا",price:"55",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"كراميل ميكاتو",price:"60",cat:"كوفي كورنر",concept:"sweet"},
+    {name:"هوت شوكليت",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"هوت شوكليت مارشيملو",price:"65",cat:"هوت درينك",concept:"sweet"},
+    {name:"هوت سيدر",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"شاي",price:"15",cat:"هوت درينك",concept:"sweet"},
+    {name:"براد شاي",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"شاي بحليب",price:"25",cat:"هوت درينك",concept:"sweet"},
+    {name:"شاي كرك",price:"30",cat:"هوت درينك",concept:"sweet"},
+    {name:"شاي أخضر",price:"15",cat:"هوت درينك",concept:"sweet"},
+    {name:"شاي فليفر",price:"25",cat:"هوت درينك",concept:"sweet"},
+    {name:"ينسون",price:"15",cat:"هوت درينك",concept:"sweet"},
+    {name:"نعناع",price:"15",cat:"هوت درينك",concept:"sweet"},
+    {name:"كركدية",price:"15",cat:"هوت درينك",concept:"sweet"},
+    {name:"جنزبيل",price:"45",cat:"هوت درينك",concept:"sweet"},
+    {name:"قرفة بحليب",price:"60",cat:"هوت درينك",concept:"sweet"},
+    {name:"سحلب مكسرات",price:"60",cat:"هوت درينك",concept:"sweet"},
+    {name:"سحلب فواكه",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"سحلب لوتس",price:"30",cat:"هوت درينك",concept:"sweet"},
+    {name:"سحلب أوريو",price:"35",cat:"هوت درينك",concept:"sweet"},
+    {name:"سحلب باستاشيو",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"صيدلية (ليمون - برتقال - قرفة - جنزبيل)",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"إسعاف (ينسون - ليمون - جنزبيل)",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"مكسن (ليمون - عسل - قرفة)",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"كهرباء (ليمون - برتقال - عسل)",price:"50",cat:"هوت درينك",concept:"sweet"},
+    {name:"فطوطة (مانجو + موز + فراوله + كيوي + توت)",price:"75",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"فطوطة اسبشيال (مانجو - كيوي - فراوله + توت)",price:"75",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"بينا كولادا (أناناس + لبن جوز هند + كريمة + رمان)",price:"70",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"بيبي لاف (مانجو + لبن جوز هند + أناناس)",price:"60",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"فلوريدا (جوافه + فراوله + مانجو + رمان)",price:"60",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"مانجويني (مانجو + موز + آيس كريم فانيليا + قرفة)",price:"60",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"أفوكادو مكسرات",price:"80",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"أفوكادو مكسرات وعسل",price:"90",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"أفوكادو كيوي",price:"110",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"أفوكادو مانجو كيوي مكسرات",price:"120",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"مانجو باشون فروت",price:"70",cat:"كوكتيلات فطوطة",concept:"sweet"},
+    {name:"أوريو",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"كراميل",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"لوتس",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"تشيز كيك",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"بلو بيري",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"ميكس بيري",price:"65",cat:"ميلك شيك",concept:"sweet"},
+    {name:"مانجو",price:"80",cat:"ميلك شيك",concept:"sweet"},
+    {name:"فراوله",price:"80",cat:"ميلك شيك",concept:"sweet"},
+    {name:"توينكز",price:"50",cat:"ميلك شيك",concept:"sweet"},
+    {name:"باستاشيو",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"كيت كات",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"سنيكرز",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"مارس",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"توينكز كاجو",price:"80",cat:"ميلك شيك",concept:"sweet"},
+    {name:"كاجو",price:"80",cat:"ميلك شيك",concept:"sweet"},
+    {name:"شوكليت",price:"60",cat:"ميلك شيك",concept:"sweet"},
+    {name:"نوتيلا",price:"50",cat:"ميلك شيك",concept:"sweet"},
+    {name:"فانيليا",price:"65",cat:"ميلك شيك",concept:"sweet"},
+    {name:"آيس لاتيه",price:"90",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"أسبانش لاتيه",price:"60",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس لاتيه تيرامسيو",price:"50",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس كابتشينو",price:"50",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس أمريكان كوفي",price:"50",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس موكا",price:"60",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس وايت موكا",price:"80",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه كوفي",price:"75",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه فانيليا",price:"30",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه كراميل",price:"50",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه شوكولاتة",price:"60",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه بندق",price:"60",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه لوتس",price:"65",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"فرابيه باستاشيو",price:"60",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"آيس لاتيه بوبا",price:"35",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"إضافة بوبا",price:"40",cat:"آيس كوفي / فرابيه",concept:"sweet"},
+    {name:"ليمون",price:"45",cat:"عصائر فريش",concept:"sweet"},
+    {name:"موز باللبن",price:"45",cat:"عصائر فريش",concept:"sweet"},
+    {name:"رمان",price:"60",cat:"عصائر فريش",concept:"sweet"},
+    {name:"جوافه",price:"45",cat:"عصائر فريش",concept:"sweet"},
+    {name:"جوافه بحليب",price:"",cat:"عصائر فريش",concept:"sweet"},
+    {name:"بلح باللبن",price:"",cat:"عصائر فريش",concept:"sweet"},
+    {name:"بطيخ",price:"40",cat:"عصائر فريش",concept:"sweet"},
+    {name:"كيوي",price:"45",cat:"عصائر فريش",concept:"sweet"},
+    {name:"كيوي مانجو",price:"60",cat:"عصائر فريش",concept:"sweet"},
+    {name:"مانجو أناناس",price:"65",cat:"عصائر فريش",concept:"sweet"},
+    {name:"برتقال جزر",price:"65",cat:"عصائر فريش",concept:"sweet"},
+    {name:"بطيخ نعناع",price:"60",cat:"عصائر فريش",concept:"sweet"},
+    {name:"جوافه نعناع",price:"45",cat:"عصائر فريش",concept:"sweet"},
+    {name:"فراوله جرجير",price:"60",cat:"عصائر فريش",concept:"sweet"},
+    {name:"كيوي برتقال",price:"40",cat:"عصائر فريش",concept:"sweet"},
+    {name:"برتقال",price:"40",cat:"عصائر فردية",concept:"sweet"},
+    {name:"مانجو",price:"35",cat:"عصائر فردية",concept:"sweet"},
+    {name:"فراوله",price:"40",cat:"عصائر فردية",concept:"sweet"},
+    {name:"ليمون نعناع",price:"45",cat:"عصائر فردية",concept:"sweet"},
+    {name:"كنتالوب",price:"45",cat:"عصائر فردية",concept:"sweet"},
+    {name:"برتقال",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"مانجو",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"فراوله",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"ليمون / ليمون نعناع",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"بطيخ",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"كيوي",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"بلو بيري",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"ميكس بيري",price:"45",cat:"سموزي",concept:"sweet"},
+    {name:"باشون فروت",price:"60",cat:"سموزي",concept:"sweet"},
+    {name:"مانجو باشون فروت",price:"60",cat:"سموزي",concept:"sweet"},
+    {name:"زبادي مانجو",price:"50",cat:"زبادي",concept:"sweet"},
+    {name:"زبادي فراوله",price:"50",cat:"زبادي",concept:"sweet"},
+    {name:"زبادي بلوبيري",price:"60",cat:"زبادي",concept:"sweet"},
+    {name:"زبادي ميكس بيري",price:"60",cat:"زبادي",concept:"sweet"},
+    {name:"زبادي موز",price:"50",cat:"زبادي",concept:"sweet"},
+    {name:"زبادي عسل",price:"50",cat:"زبادي",concept:"sweet"},
+    {name:"فطوطة",price:"70",cat:"زبادي",concept:"sweet"},
+    {name:"هاواي (مينت + صودا + أناناس)",price:"50",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"بلو هاواي (بلو كوراسون + صودا + أناناس)",price:"55",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"صن شاين (صودا + ليمون + نعناع + رمان)",price:"55",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"بلو بيتش (بلو كوراسون + صودا + برتقال + ليمون)",price:"60",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"شيري كولا",price:"50",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"ريد بول بلي (بلو كوراسون + برتقال + ريد بول)",price:"100",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"مخبتو",price:"60",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"آيس تي / آيس تي بوبا",price:"60",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"في يلو",price:"65",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"توتي بينك",price:"65",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"انتعاش فطوطة",price:"20",cat:"مشروبات منعشة",concept:"sweet"},
+    {name:"آيس كريم ٢ بولة",price:"40",cat:"آيس كريم",concept:"sweet"},
+    {name:"آيس كريم ٣ بولة",price:"50",cat:"آيس كريم",concept:"sweet"},
+    {name:"آيس كريم فواكه",price:"60",cat:"آيس كريم",concept:"sweet"},
+    {name:"آيس كريم فطوطة",price:"75",cat:"آيس كريم",concept:"sweet"},
+    {name:"آيس كريم بولة",price:"10",cat:"آيس كريم",concept:"sweet"},
+    {name:"مياه كبيرة",price:"15",cat:"سوفت درينك",concept:"sweet"},
+    {name:"مياه صغيرة",price:"10",cat:"سوفت درينك",concept:"sweet"},
+    {name:"بيبسي",price:"25",cat:"سوفت درينك",concept:"sweet"},
+    {name:"ميرندا",price:"25",cat:"سوفت درينك",concept:"sweet"},
+    {name:"سفن",price:"25",cat:"سوفت درينك",concept:"sweet"},
+    {name:"ببريل",price:"30",cat:"سوفت درينك",concept:"sweet"},
+    {name:"فيروز",price:"30",cat:"سوفت درينك",concept:"sweet"},
+    {name:"شويبس",price:"30",cat:"سوفت درينك",concept:"sweet"},
+    {name:"في كولا",price:"25",cat:"سوفت درينك",concept:"sweet"},
+    {name:"تويست",price:"25",cat:"سوفت درينك",concept:"sweet"},
+    {name:"ريد بول",price:"85",cat:"سوفت درينك",concept:"sweet"},
+    {name:"سحلب",price:"40",cat:"أكل شتوي",concept:"sweet"},
+    {name:"سحلب مكسرات",price:"60",cat:"أكل شتوي",concept:"sweet"},
+    {name:"بليلة",price:"40",cat:"أكل شتوي",concept:"sweet"},
+    {name:"حمص الشام",price:"45",cat:"أكل شتوي",concept:"sweet"},
+    {name:"أم علي ساده",price:"50",cat:"أكل شتوي",concept:"sweet"},
+    {name:"أم علي مكسرات",price:"75",cat:"أكل شتوي",concept:"sweet"},
+    {name:"أم علي مكسرات وفواكه + آيس كريم",price:"90",cat:"أكل شتوي",concept:"sweet"},
+    {name:"تشيز كيك",price:"60",cat:"ديزرت",concept:"sweet"},
+    {name:"تشيز كيك فيفر",price:"55",cat:"ديزرت",concept:"sweet"},
+    {name:"فادح كيك",price:"65",cat:"ديزرت",concept:"sweet"},
+    {name:"براونيز",price:"100",cat:"ديزرت",concept:"sweet"},
+    {name:"مولتن كيك",price:"100",cat:"ديزرت",concept:"sweet"},
+    {name:"طاجن نوتيلا",price:"65",cat:"ديزرت",concept:"sweet"},
+    {name:"طاجن نوتيلا لوتس",price:"75",cat:"ديزرت",concept:"sweet"},
+    {name:"طاجن نوتيلا باستاشيو",price:"100",cat:"ديزرت",concept:"sweet"},
+    {name:"طاجن نوتيلا فواكه + آيس كريم",price:"100",cat:"ديزرت",concept:"sweet"},
+    {name:"طاجن وافل نوتيلا فواكه + آيس كريم",price:"100",cat:"ديزرت",concept:"sweet"},
+    {name:"أرز باللبن ساده",price:"25",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن مكسرات",price:"35",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن عسل",price:"35",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن نوتيلا",price:"45",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن فراوله",price:"40",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن مانجو",price:"40",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن باستاشيو",price:"60",cat:"أرز باللبن",concept:"sweet"},
+    {name:"أرز باللبن فواكه + آيس كريم",price:"75",cat:"أرز باللبن",concept:"sweet"},
+    {name:"قشطوطه كلاسيك",price:"55",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه نوتيلا",price:"60",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه لوتس",price:"70",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه كيندر",price:"70",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه باستاشيو",price:"65",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه مانجو",price:"65",cat:"قشطوطه",concept:"sweet"},
+    {name:"قشطوطه فراوله",price:"65",cat:"قشطوطه",concept:"sweet"},
+    {name:"كنافه نوتيلا",price:"50",cat:"كنافه",concept:"sweet"},
+    {name:"كنافه نوتيلا لوتس",price:"60",cat:"كنافه",concept:"sweet"},
+    {name:"كنافه نوتيلا كيندر",price:"60",cat:"كنافه",concept:"sweet"},
+    {name:"كنافه نوتيلا باستاشيو",price:"70",cat:"كنافه",concept:"sweet"},
+    {name:"كنافه نوتيلا مانجو",price:"60",cat:"كنافه",concept:"sweet"},
+    {name:"كنافه نوتيلا فواكه",price:"75",cat:"كنافه",concept:"sweet"},
+    {name:"بان كيك نوتيلا ١٠ قطع",price:"40",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك نوتيلا ٣٠ قطعة",price:"150",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك نوتيلا ٣٥ قطعة",price:"150",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك لوتس ١٠ قطع",price:"60",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك لوتس ٢٠ قطع",price:"80",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك لوتس ٢٥ قطعة",price:"95",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك باستاشيو ١٥ قطعة",price:"135",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك باستاشيو ٢٠ قطعة",price:"135",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك باستاشيو ٢٥ قطعة",price:"135",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك فورسيزون ٢٠ قطعة",price:"135",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك فورسيزون ٢٥ قطعة",price:"",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك فورسيزون ٣٠ قطعة",price:"",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك فواكه ٣٠ قطعة",price:"",cat:"بان كيك",concept:"sweet"},
+    {name:"بان كيك مارشيملو",price:"",cat:"بان كيك",concept:"sweet"},
+    {name:"وافل نوتيلا قطعة",price:"40",cat:"وافل",concept:"sweet"},
+    {name:"وافل نوتيلا قطعتين",price:"75",cat:"وافل",concept:"sweet"},
+    {name:"وافل نوتيلا ٣ قطع",price:"155",cat:"وافل",concept:"sweet"},
+    {name:"وافل نوتيلا ٤ قطع",price:"45",cat:"وافل",concept:"sweet"},
+    {name:"وافل لوتس قطعة",price:"85",cat:"وافل",concept:"sweet"},
+    {name:"وافل لوتس قطعتين",price:"130",cat:"وافل",concept:"sweet"},
+    {name:"وافل لوتس ٣ قطع",price:"175",cat:"وافل",concept:"sweet"},
+    {name:"وافل لوتس ٤ قطع",price:"55",cat:"وافل",concept:"sweet"},
+    {name:"وافل باستاشيو قطعة",price:"105",cat:"وافل",concept:"sweet"},
+    {name:"وافل باستاشيو قطعتين",price:"160",cat:"وافل",concept:"sweet"},
+    {name:"وافل باستاشيو ٣ قطع",price:"150",cat:"وافل",concept:"sweet"},
+    {name:"وافل باستاشيو ٤ قطع",price:"150",cat:"وافل",concept:"sweet"},
+    {name:"وافل نوتيلا فواكه + آيس كريم",price:"30",cat:"وافل",concept:"sweet"},
+    {name:"وافل نوتيلا مارشيملو",price:"40",cat:"وافل",concept:"sweet"},
+    {name:"وافل استيك نوتيلا",price:"50",cat:"وافل",concept:"sweet"},
+    {name:"وافل استيك لوتس",price:"115",cat:"وافل",concept:"sweet"},
+    {name:"وافل استيك باستاشيو",price:"215",cat:"وافل",concept:"sweet"},
+    {name:"سكليت وافل",price:"100",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت براونيز",price:"100",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت مولتن كيك",price:"80",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت كورواسون",price:"120",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت نوتيلا",price:"65",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت لوتس",price:"95",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت باستاشيو",price:"75",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت كيندر",price:"95",cat:"سكليت",concept:"sweet"},
+    {name:"سكليت فواكه",price:"115",cat:"سكليت",concept:"sweet"},
+    {name:"كريب دبي",price:"130",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا",price:"65",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا موز",price:"15",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا موز أوريو",price:"85",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا لوتس",price:"80",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا باستاشيو",price:"90",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب نوتيلا كيندر",price:"80",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب فيوتشيني (من اختيارك)",price:"80",cat:"كريب حلو",concept:"sweet"},
+    {name:"كريب فطوطة (روال براونيز - هوهوز)",price:"100",cat:"كريب حلو",concept:"sweet"},
+    {name:"باستا ساده",price:"70",cat:"باستا",concept:"savory"},
+    {name:"باستا وايت صوص",price:"80",cat:"باستا",concept:"savory"},
+    {name:"باستا ريد صوص",price:"80",cat:"باستا",concept:"savory"},
+    {name:"باستا فطوطة",price:"110",cat:"باستا",concept:"savory"},
+    {name:"باستا مكس جبن",price:"110",cat:"باستا",concept:"savory"},
+    {name:"كساديا سجق",price:"90",cat:"كساديا",concept:"savory"},
+    {name:"كساديا لحمه",price:"110",cat:"كساديا",concept:"savory"},
+    {name:"كساديا فراخ",price:"130",cat:"كساديا",concept:"savory"},
+    {name:"كساديا تونه",price:"150",cat:"كساديا",concept:"savory"},
+    {name:"بيف سنجل",price:"100",cat:"برجر",concept:"savory"},
+    {name:"تشيكن سنجل",price:"100",cat:"برجر",concept:"savory"},
+    {name:"تشيكن فطوطة",price:"130",cat:"برجر",concept:"savory"},
+    {name:"بيف دابل",price:"140",cat:"برجر",concept:"savory"},
+    {name:"تشيكن دابل",price:"140",cat:"برجر",concept:"savory"},
+    {name:"بيف تريبل",price:"180",cat:"برجر",concept:"savory"},
+    {name:"تشيكن تريبل",price:"180",cat:"برجر",concept:"savory"},
+    {name:"بيف فطوطة",price:"200",cat:"برجر",concept:"savory"},
+    {name:"تورتيلا بطاطس",price:"50",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا سجق",price:"60",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا هوت دوج",price:"60",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا استريبس",price:"80",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا شيش",price:"80",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا شاورما",price:"80",cat:"تورتيلا",concept:"savory"},
+    {name:"تورتيلا برجر بلدي",price:"80",cat:"تورتيلا",concept:"savory"},
+    {name:"كريب ساده",price:"70",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب كرانش",price:"70",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب سجق (لحوم)",price:"70",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب هوت دوج",price:"70",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب سجق (فراخ)",price:"90",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب شاورما",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب فاهيتا",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب باربيكيو",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب رانش",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب استريبس",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب بانيه فريش",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب مكس جبن",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"كريب برجر بلدي",price:"110",cat:"كريب مالح",concept:"savory"},
+    {name:"سجق",price:"60",cat:"ساندويتش",concept:"savory"},
+    {name:"هوت دوج",price:"60",cat:"ساندويتش",concept:"savory"},
+    {name:"كرانش",price:"60",cat:"ساندويتش",concept:"savory"},
+    {name:"شاورما",price:"80",cat:"ساندويتش",concept:"savory"},
+    {name:"فاهيتا",price:"80",cat:"ساندويتش",concept:"savory"},
+    {name:"باربيكيو",price:"80",cat:"ساندويتش",concept:"savory"},
+    {name:"بانيه فريش",price:"90",cat:"ساندويتش",concept:"savory"},
+    {name:"شيش",price:"110",cat:"ساندويتش",concept:"savory"},
+    {name:"استريبس",price:"110",cat:"ساندويتش",concept:"savory"},
+    {name:"مكس لحوم",price:"150",cat:"ميكس",concept:"savory"},
+    {name:"مكس فراخ",price:"150",cat:"ميكس",concept:"savory"},
+    {name:"مكس فطوطة",price:"185",cat:"ميكس",concept:"savory"},
+    {name:"ريب بطاطس",price:"30",cat:"أطباق جانبية",concept:"savory"},
+    {name:"بطاطس",price:"30",cat:"أطباق جانبية",concept:"savory"},
+    {name:"إضافة صوص (كاتشب / مايونيز)",price:"10",cat:"إضافات",concept:"savory"},
+    {name:"تركى",price:"20",cat:"إضافات",concept:"savory"},
+    {name:"سلامي",price:"20",cat:"إضافات",concept:"savory"},
+    {name:"روزبيف",price:"20",cat:"إضافات",concept:"savory"},
+    {name:"٢ صوابع موتزاريلا",price:"25",cat:"إضافات",concept:"savory"},
+    {name:"باكت بطاطس",price:"30",cat:"إضافات",concept:"savory"},
+    {name:"كرانش (٣ قطع)",price:"60",cat:"إضافات",concept:"savory"},
+    {name:"هوت دوج (٣ قطع)",price:"60",cat:"إضافات",concept:"savory"},
+    {name:"استريبس (٤ قطع)",price:"80",cat:"إضافات",concept:"savory"},
+    {name:"برجر بلدي (قطعة)",price:"80",cat:"إضافات",concept:"savory"},
+  ];
+
+        // ── Greeting ──────────────────────────────────────────
+        const greetMsg = 'أهلاً بيك في كافيه فطوطة! 🌿\nأنا فطوطة بوت، هساعدك تلاقي أي صنف أو تعرف سعره. اكتب اسم المنتج اللي بتدور عليه! 😊';
+
+        function addMsg(text, sender = 'bot') {
+            const wrapper = document.createElement('div');
+            wrapper.className = `chatbot-msg-wrapper ${sender}`;
+            const bubble = document.createElement('div');
+            bubble.className = 'chatbot-msg';
+            bubble.innerHTML = text.replace(/\n/g,'<br>');
+            wrapper.appendChild(bubble);
+            chatbotMessages.appendChild(wrapper);
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+        }
+
+        function searchMenu(query) {
+            const q = query.trim().toLowerCase();
+            if (!q) return null;
+            // exact or partial match
+            const results = menuDB.filter(item =>
+                item.name.toLowerCase().includes(q) ||
+                item.cat.toLowerCase().includes(q)
+            );
+            return results;
+        }
+
+        function buildReply(query) {
+            // Greeting triggers
+            const greetWords = ['اهلا','أهلا','هاي','مرحبا','مرحباً','سلام','هلو','hi','hello'];
+            if (greetWords.some(w => query.toLowerCase().includes(w))) {
+                return greetMsg;
+            }
+            // Order trigger
+            if (query.includes('اطلب') || query.includes('طلب') || query.includes('عايز')) {
+                return 'لطلب أي صنف اضغط على زرار <b>اطلب الآن</b> في الكارت اللي جنب اسمه 📲، أو كلمنا على واتساب مباشرة!';
+            }
+            const results = searchMenu(query);
+            if (!results || results.length === 0) {
+                return `مش لاقيتش "<b>${query}</b>" في المنيو 😅<br>جرب تكتب جزء من الاسم، أو تسألني عن قسم معين زي: <i>ميلك شيك، برجر، كوفي كورنر</i> وغيرها.`;
+            }
+            if (results.length === 1) {
+                const it = results[0];
+                const priceText = it.price ? `السعر: <b>${it.price} EGP</b>` : 'السعر: <b>اسأل الكاشير</b>';
+                return `وجدت: <b>${it.name}</b><br>القسم: ${it.cat}<br>${priceText} ✅`;
+            }
+            // Multiple results
+            let reply = `لقيت <b>${results.length}</b> نتيجة:<br><br>`;
+            const show = results.slice(0, 8);
+            show.forEach(it => {
+                const pr = it.price ? `${it.price} EGP` : 'اسأل الكاشير';
+                reply += `🔸 <b>${it.name}</b> — ${pr} (قسم ${it.cat})<br>`;
+            });
+            if (results.length > 8) reply += `<br>... و${results.length - 8} نتيجة أخرى. دقق البحث!`;
+            return reply;
+        }
+
+        function handleUserMsg() {
+            const text = chatbotInput.value.trim();
+            if (!text) return;
+            addMsg(text, 'user');
+            chatbotInput.value = '';
+            setTimeout(() => addMsg(buildReply(text), 'bot'), 320);
+        }
+
+        chatbotToggle.addEventListener('click', () => {
+            const isHidden = chatbotWindow.getAttribute('aria-hidden') !== 'false';
+            chatbotWindow.setAttribute('aria-hidden', isHidden ? 'false' : 'true');
+            if (isHidden && chatbotMessages.children.length === 0) {
+                addMsg(greetMsg, 'bot');
+            }
+        });
+
+        if (chatbotClose) {
+            chatbotClose.addEventListener('click', () => chatbotWindow.setAttribute('aria-hidden', 'true'));
+        }
+
+        chatbotSend.addEventListener('click', handleUserMsg);
+        chatbotInput.addEventListener('keydown', e => {
+            if (e.key === 'Enter') handleUserMsg();
+        });
+    }
+

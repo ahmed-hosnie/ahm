@@ -1,0 +1,662 @@
+{"step_index":0,"source":"USER_EXPLICIT","type":"USER_INPUT","status":"DONE","created_at":"2026-07-08T19:05:15Z","content":"<USER_REQUEST>\nانت شايف الموقع الي انت عامله\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-07-08T22:05:15+03:00.\n</ADDITIONAL_METADATA>\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Model Selection` from None to Gemini 3.5 Flash (High). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.\n</USER_SETTINGS_CHANGE>"}
+{"step_index":1,"source":"SYSTEM","type":"CONVERSATION_HISTORY","status":"DONE","created_at":"2026-07-08T19:05:15Z"}
+{"step_index":2,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:15Z","content":"I will check the files in the workspace directory to see what website has been built or is currently present in your project.","tool_calls":[{"name":"list_dir","args":{"DirectoryPath":"\"c:\\\\Users\\\\HP\\\\Desktop\\\\fatotaa\"","toolAction":"\"Listing the files in the workspace directory\"","toolSummary":"\"List workspace directory\""}}]}
+{"step_index":3,"source":"MODEL","type":"LIST_DIRECTORY","status":"DONE","created_at":"2026-07-08T19:05:16Z","content":"Created At: 2026-07-08T19:05:16Z\nCompleted At: 2026-07-08T19:05:16Z\n{\"name\":\"assets\", \"isDir\":true}\n{\"name\":\"index.html\", \"sizeBytes\":\"69216\"}\n{\"name\":\"script.js\", \"sizeBytes\":\"17213\"}\n{\"name\":\"style.css\", \"sizeBytes\":\"58306\"}\n\nSummary: This directory contains 1 subdirectories and 3 files."}
+{"step_index":5,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:16Z","content":"I will now inspect the contents of the `assets` directory to see what resources are stored there.","tool_calls":[{"name":"list_dir","args":{"DirectoryPath":"\"c:\\\\Users\\\\HP\\\\Desktop\\\\fatotaa\\\\assets\"","toolAction":"\"Listing files in assets directory\"","toolSummary":"\"List assets directory\""}}]}
+{"step_index":6,"source":"MODEL","type":"LIST_DIRECTORY","status":"DONE","created_at":"2026-07-08T19:05:19Z","content":"Created At: 2026-07-08T19:05:19Z\nCompleted At: 2026-07-08T19:05:19Z\n{\"name\":\"coffee-special.png\", \"sizeBytes\":\"723639\"}\n{\"name\":\"drinks.png\", \"sizeBytes\":\"779578\"}\n{\"name\":\"fatota-cocktail.png\", \"sizeBytes\":\"764860\"}\n{\"name\":\"hero-bg.png\", \"sizeBytes\":\"790344\"}\n{\"name\":\"logo.jpg\", \"sizeBytes\":\"250959\"}\n{\"name\":\"mini-pancakes.png\", \"sizeBytes\":\"731964\"}\n{\"name\":\"offer-100.jpg\", \"sizeBytes\":\"343117\"}\n{\"name\":\"offer-150.jpg\", \"sizeBytes\":\"358133\"}\n{\"name\":\"pancakes-real.jpg\", \"sizeBytes\":\"425848\"}\n{\"name\":\"waffle-real.jpg\", \"sizeBytes\":\"468916\"}\n\nSummary: This directory contains 0 subdirectories and 10 files."}
+{"step_index":7,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:19Z","content":"I will read the top portion of [index.html](file:///c:/Users/HP/Desktop/fatotaa/index.html) to understand the structure and content of the website.","tool_calls":[{"name":"view_file","args":{"AbsolutePath":"\"c:\\\\Users\\\\HP\\\\Desktop\\\\fatotaa\\\\index.html\"","EndLine":"200","StartLine":"1","toolAction":"\"Reading index.html\"","toolSummary":"\"View index.html\""}}]}
+{"step_index":8,"source":"MODEL","type":"VIEW_FILE","status":"DONE","created_at":"2026-07-08T19:05:20Z","content":"Created At: 2026-07-08T19:05:20Z\nCompleted At: 2026-07-08T19:05:20Z\nFile Path: `file:///c:/Users/HP/Desktop/fatotaa/index.html`\nTotal Lines: 1061\nTotal Bytes: 69216\nShowing lines 1 to 200\nThe following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.\n1: <!DOCTYPE html>\r\n2: <html lang=\"ar\" dir=\"rtl\">\r\n3: <head>\r\n4:     <meta charset=\"UTF-8\">\r\n5:     <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n6:     \r\n7:     <!-- SEO Optimization -->\r\n8:     <title>كافيه فطوطة | تجربة استثنائية للقهوة والحلويات والمشروبات الطازجة</title>\r\n9:     <meta name=\"description\" content=\"كافيه فطوطة في مدينة الخانكة يقدم لك أفضل أنواع القهوة التركية والفرنسية والمختصة، العصائر الطبيعية الطازجة، كوكتيل فطوطة الشهير، والميني بان كيك البلجيكي اللذيذ. اطلب الآن!\">\r\n10:     <meta name=\"keywords\" content=\"فطوطة, كافيه فطوطة, فطوطة الخانكة, ميني بان كيك, قهوة مختصة, عصائر فريش, كوكتيل فطوطة, كافيه الخانكة, مطعم الخانكة, قهوة تركي, آيس لاتيه\">\r\n11:     <meta name=\"author\" content=\"أحمد حسني\">\r\n12:     \r\n13:     <!-- Open Graph / Facebook -->\r\n14:     <meta property=\"og:type\" content=\"website\">\r\n15:     <meta property=\"og:url\" content=\"https://www.facebook.com/fatoracafa?locale=ar_AR\">\r\n16:     <meta property=\"og:title\" content=\"كافيه فطوطة | المذاق الأصيل والقهوة الفاخرة\">\r\n17:     <meta property=\"og:description\" content=\"استمتع بألذ ميني بان كيك وأجود أنواع القهوة والعصائر الطازجة في الخانكة. تجربة مميزة بانتظارك!\">\r\n18:  \n<truncated 8945 bytes>\n </div>\r\n168:             </div>\r\n169:         </div>\r\n170:     </div>\r\n171: \r\n172:     <!-- Main Content -->\r\n173:     <main>\r\n174: \r\n175:         <!-- 1. Hero Section -->\r\n176:         <section id=\"home\" class=\"hero-section\">\r\n177:             <div class=\"hero-bg-overlay\" style=\"background-image: url('assets/hero-bg.png');\"></div>\r\n178:             <div class=\"hero-gradient\"></div>\r\n179:             \r\n180:             <div class=\"container hero-container\">\r\n181:                 <div class=\"hero-content\">\r\n182:                     <div class=\"premium-badge reveal-fade\">\r\n183:                         <span class=\"gold-star\">★</span>\r\n184:                         <span>تجربة ضيافة ملكية في الخانكة</span>\r\n185:                         <span class=\"gold-star\">★</span>\r\n186:                     </div>\r\n187:                     \r\n188:                     <h1 class=\"hero-title reveal-slide-up\">\r\n189:                         فطوطة كافيه <br>\r\n190:                         <span class=\"gradient-text\">مذاقٌ يجمع بين الأصالة والسعادة</span>\r\n191:                     </h1>\r\n192:                     \r\n193:                     <p class=\"hero-desc reveal-slide-up\">\r\n194:                         دلل حواسك بأشهى الحلويات المبتكرة والمشروبات الطبيعية الطازجة، ونخبة القهوة العالمية الفاخرة. ننسج النكهات بكل حب لنهديك تجربة لا تُنسى في كل زيارة.\r\n195:                     </p>\r\n196:                     \r\n197:                     <div class=\"hero-actions reveal-slide-up\">\r\n198:                         <a href=\"#menu\" class=\"btn btn-primary btn-lg\">\r\n199:                             <span>تصفح المنيو المتميز</span>\r\n200:                         </a>\r\nThe above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.\n","truncated_fields":["content"]}
+{"step_index":9,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:20Z","content":"I will list the contents of the artifacts directory to see if there are any plans, logs, or other files saved for this conversation.","tool_calls":[{"name":"list_dir","args":{"DirectoryPath":"\"C:\\\\Users\\\\HP\\\\.gemini\\\\antigravity\\\\brain\\\\011c15dc-160a-48f5-97c9-ca189d28b584\"","toolAction":"\"Listing the artifacts directory\"","toolSummary":"\"List artifacts directory\""}}]}
+{"step_index":10,"source":"MODEL","type":"LIST_DIRECTORY","status":"DONE","created_at":"2026-07-08T19:05:22Z","content":"Created At: 2026-07-08T19:05:22Z\nCompleted At: 2026-07-08T19:05:22Z\n{\"name\":\".system_generated\", \"isDir\":true}\n\nSummary: This directory contains 1 subdirectories and 0 files."}
+{"step_index":11,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:22Z","content":"I will check the `.system_generated` subdirectory to see what is inside it.","tool_calls":[{"name":"list_dir","args":{"DirectoryPath":"\"C:\\\\Users\\\\HP\\\\.gemini\\\\antigravity\\\\brain\\\\011c15dc-160a-48f5-97c9-ca189d28b584\\\\.system_generated\"","toolAction":"\"Listing the system_generated directory\"","toolSummary":"\"List system_generated directory\""}}]}
+{"step_index":12,"source":"MODEL","type":"LIST_DIRECTORY","status":"DONE","created_at":"2026-07-08T19:05:25Z","content":"Created At: 2026-07-08T19:05:25Z\nCompleted At: 2026-07-08T19:05:25Z\n{\"name\":\"logs\", \"isDir\":true}\n\nSummary: This directory contains 1 subdirectories and 0 files."}
+{"step_index":13,"source":"MODEL","type":"PLANNER_RESPONSE","status":"DONE","created_at":"2026-07-08T19:05:25Z","content":"I will list the logs directory to see the available conversation files.","tool_calls":[{"name":"list_dir","args":{"DirectoryPath":"\"C:\\\\Users\\\\HP\\\\.gemini\\\\antigravity\\\\brain\\\\011c15dc-160a-48f5-97c9-ca189d28b584\\\\.system_generated\\\\logs\"","toolAction":"\"Listing the logs directory\"","toolSummary":"\"List logs directory\""}}]}
+{"step_index":14,"source":"MODEL","type":"LIST_DIRECTORY","status":"DONE","created_at":"2026-07-08T19:05:26Z","content":"Created At: 2026-07-08T19:05:26Z\nCompleted At: 2026-07-08T19:05:26Z\n{\"name\":\"transcript.jsonl\", \"sizeBytes\":\"9458\"}\n{\"name\":\"transcript_full.jsonl\", \"sizeBytes\":\"18826\"}\n\nSummary: This directory contains 0 subdirectories and 2 files."}
+
+    <meta property="og:title" content="كافيه فطوطة | المذاق الأصيل والقهوة الفاخرة">
+    <meta property="og:description" content="استمتع بألذ ميني بان كيك وأجود أنواع القهوة والعصائر الطازجة في الخانكة. تجربة مميزة بانتظارك!">
+    <meta property="og:image" content="assets/logo.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="كافيه فطوطة | المذاق الأصيل والقهوة الفاخرة">
+    <meta property="twitter:description" content="استمتع بألذ ميني بان كيك وأجود أنواع القهوة والعصائر الطازجة في الخانكة. تجربة مميزة بانتظارك!">
+    <meta property="twitter:image" content="assets/logo.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrRestaurant",
+      "name": "كافيه فطوطة - Fatota Cafe",
+      "image": "assets/logo.jpg",
+      "url": "https://www.facebook.com/fatoracafa?locale=ar_AR",
+      "telephone": "+201100251208",
+      "priceRange": "$$",
+      "menu": "https://www.facebook.com/fatoracafa?locale=ar_AR",
+      "servesCuisine": "Dessert, Beverages, Coffee, Pancakes",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "أمام مسجد أبومترد",
+        "addressLocality": "مدينة الخانكة, القليوبية",
+        "addressCountry": "EG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "30.2114",
+        "longitude": "31.3681"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "02:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/fatoracafa?locale=ar_AR",
+        "https://www.instagram.com/fatota.cafe/"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Loading Screen (Preloader) -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="logo-spinner">
+                <img src="assets/logo.jpg" alt="فطوطة كافيه" class="preloader-logo">
+            </div>
+            <h1 class="loader-text">فطوطة كافيه</h1>
+            <span class="loader-sub">مذاقٌ يبهج الحواس...</span>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6" class="floating-whatsapp" target="_blank" aria-label="تواصل معنا عبر واتساب">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.863-9.755.002-2.61-1.01-5.063-2.85-6.907C16.643 2.1 14.224 1.1 11.72 1.1c-5.439 0-9.867 4.373-9.87 9.758 0 1.742.483 3.442 1.4 4.979l-.993 3.627 3.738-.968zm11.374-7.628c-.3-.15-1.774-.865-2.047-.964-.274-.1-.474-.15-.674.15-.2.3-.774.964-.95 1.163-.175.2-.35.224-.65.074-3.51-1.72-4.16-2.4-4.83-3.535-.175-.3-.018-.463.13-.61l.4-.46c.15-.176.2-.3.3-.5.1-.2.05-.375-.025-.526-.075-.15-.675-1.608-.925-2.203-.244-.582-.49-.5-.674-.51-.175-.007-.375-.01-.575-.01-.2 0-.525.075-.8.376-.275.3-1.05 1.012-1.05 2.47 0 1.456 1.075 2.862 1.225 3.06 1.425 1.807 3.325 3.166 6.22 4.29.69.268 1.225.428 1.64.56.69.217 1.32.187 1.815.113.55-.083 1.774-.716 2.024-1.408.25-.69.25-1.28.175-1.408-.075-.125-.275-.2-5.75-.35z"/>
+        </svg>
+        <span class="tooltip">اطلب الآن</span>
+    </a>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="container navbar-container">
+            <!-- Logo Section -->
+            <a href="#home" class="logo">
+                <img src="assets/logo.jpg" alt="شعار كافيه فطوطة" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand-name">فطوطة</span>
+                    <span class="brand-sub">CAFÉ & DESSERTS</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home" class="active">الرئيسية</a></li>
+                    <li><a href="#offers">أقوى العروض</a></li>
+                    <li><a href="#about">قصتنا</a></li>
+                    <li><a href="#signature">الأكثر طلباً</a></li>
+                    <li><a href="#menu">قائمة الطعام</a></li>
+                    <li><a href="#why-us">لماذا نحن</a></li>
+                    <li><a href="#gallery">المعرض</a></li>
+                    <li><a href="#reviews">آراء العملاء</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA Buttons -->
+            <div class="nav-actions">
+                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D8%B9%D8%B6%20%D8%A7%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA" class="btn btn-secondary nav-order-btn" target="_blank">
+                    <span>اطلب الآن</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                    </svg>
+                </a>
+                
+                <!-- Toggle Hamburger Menu -->
+                <button class="hamburger-menu" id="hamburger-btn" aria-label="فتح القائمة">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav">
+        <div class="mobile-nav-content">
+            <button class="close-mobile-nav" id="close-mobile-nav" aria-label="إغلاق القائمة">&times;</button>
+            <nav class="mobile-links">
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#offers">أقوى العروض</a></li>
+                    <li><a href="#about">قصتنا</a></li>
+                    <li><a href="#signature">الأكثر طلباً</a></li>
+                    <li><a href="#menu">قائمة الطعام</a></li>
+                    <li><a href="#why-us">لماذا نحن</a></li>
+                    <li><a href="#gallery">المعرض</a></li>
+                    <li><a href="#reviews">آراء العملاء</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-nav-footer">
+                <p>تواصل معنا مباشرة:</p>
+                <div class="mobile-socials">
+                    <a href="tel:01100251208" class="call-icon" aria-label="اتصال هاتفي">📞</a>
+                    <a href="https://wa.me/201100251208" class="whatsapp-icon" aria-label="واتساب">💬</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay" style="background-image: url('assets/hero-bg.png');"></div>
+            <div class="hero-gradient"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="premium-badge reveal-fade">
+                        <span class="gold-star">★</span>
+                        <span>تجربة ضيافة ملكية في الخانكة</span>
+                        <span class="gold-star">★</span>
+                    </div>
+                    
+                    <h1 class="hero-title reveal-slide-up">
+                        فطوطة كافيه <br>
+                        <span class="gradient-text">مذاقٌ يجمع بين الأصالة والسعادة</span>
+                    </h1>
+                    
+                    <p class="hero-desc reveal-slide-up">
+                        دلل حواسك بأشهى الحلويات المبتكرة والمشروبات الطبيعية الطازجة، ونخبة القهوة العالمية الفاخرة. ننسج النكهات بكل حب لنهديك تجربة لا تُنسى في كل زيارة.
+                    </p>
+                    
+                    <div class="hero-actions reveal-slide-up">
+                        <a href="#menu" class="btn btn-primary btn-lg">
+                            <span>تصفح المنيو المتميز</span>
+                        </a>
+                        <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%B7%D9%84%D8%A8" class="btn btn-secondary btn-lg" target="_blank">
+                            <span>اطلب عبر واتساب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Floating Interactive Widget (Featured mini pancakes offer) -->
+                <div class="hero-widget reveal-fade-right">
+                    <div class="widget-glass-card">
+                        <div class="widget-badge">الأكثر طلباً 🔥</div>
+                        <img src="assets/pancakes-real.jpg" alt="ميني بان كيك فاخر" class="widget-img" loading="lazy">
+                        <div class="widget-info">
+                            <h3>ميني بان كيك فطوطة</h3>
+                            <p>هش، خفيف، ومغطى بألذ أنواع الشوكولاتة واللوتس والبستاشيو الطازج.</p>
+                            <div class="widget-footer">
+                                <span class="widget-price">يبدأ من 35 EGP</span>
+                                <a href="#signature" class="widget-link">اكتشف الطعم ←</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Elegant Section Divider Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#offers" aria-label="انتقل لأسفل">
+                    <div class="mouse-icon">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+        <!-- 1.5 Special Offers Section (العروض الخاصة) -->
+        <section id="offers" class="offers-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-subtitle">وفر أكثر مع فطوطة</div>
+                    <h2 class="section-title">العروض الخاصة والحصرية</h2>
+                    <p class="section-desc">أقوى العروض التوفيرية المحضرة خصيصاً لتمنحك وجبة متكاملة بأفضل سعر في الخانكة.</p>
+                </div>
+                
+                <div class="grid-2-col gap-lg">
+                    <!-- Offer 1: 100 EGP -->
+                    <div class="offer-card reveal-fade-up">
+                        <div class="offer-badge">عرض الـ 100 جنيه 🔥</div>
+                        <div class="offer-img-container">
+                            <img src="assets/offer-100.jpg" alt="عرض كريب بطاطس وميني بان كيك وعصير كنتالوب" class="offer-img" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>وجبة التوفير الذهبية</h3>
+                            <p class="offer-details-text">احصل على كريب بطاطس مقرمش ولذيذ + علبة ميني بان كيك هشة بصوص الشوكولاتة + عصير كنتالوب طبيعي منعش فريش.</p>
+                            <div class="offer-items-tags">
+                                <span class="tag">كريب بطاطس 🍟</span>
+                                <span class="tag">ميني بان كيك 🥞</span>
+                                <span class="tag">عصير كنتالوب 🍈</span>
+                            </div>
+                            <div class="offer-footer">
+                                <div class="offer-price">
+                                    <span class="price-val">100 EGP</span>
+                                    <span class="price-old">135 EGP</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-order-wa" data-item="عرض التوفير 100 جنيه (كريب بطاطس + ميني بان كيك + عصير كنتالوب)" data-price="100">اطلب العرض الآن</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Offer 2: 150 EGP -->
+                    <div class="offer-card reveal-fade-up">
+                        <div class="offer-badge">عرض الـ 150 جنيه 🔥</div>
+                        <div class="offer-img-container">
+                            <img src="assets/offer-150.jpg" alt="عرض كريب استربس وعصير فراولة وعصير كنتالوب" class="offer-img" loading="lazy">
+                        </div>
+                        <div class="offer-content">
+                            <h3>وجبة الشبع والسعادة</h3>
+                            <p class="offer-details-text">احصل على كريب دجاج استربس مقرمش غني بالجبن والصلصات + عصير فراولة طبيعي فريش + عصير كنتالوب طبيعي فريش.</p>
+                            <div class="offer-items-tags">
+                                <span class="tag">كريب استربس 🍗</span>
+                                <span class="tag">عصير فراولة 🍓</span>
+                                <span class="tag">عصير كنتالوب 🍈</span>
+                            </div>
+                            <div class="offer-footer">
+                                <div class="offer-price">
+                                    <span class="price-val">150 EGP</span>
+                                    <span class="price-old">195 EGP</span>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-order-wa" data-item="عرض الشبع 150 جنيه (كريب استربس + عصير فراولة + عصير كنتالوب)" data-price="150">اطلب العرض الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 2. About The Brand Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="grid-2-col align-center">
+                    
+                    <!-- Text Side -->
+                    <div class="about-content reveal-fade-left">
+                        <div class="section-subtitle">شغف الجودة والتميز</div>
+                        <h2 class="section-title">حكايتنا في "فطوطة كافيه"</h2>
+                        
+                        <p class="about-text-highlight">
+                            بدأت قصتنا بشغف بسيط: تقديم لحظات من السعادة الحقيقية من خلال كوب قهوة مثالي وطبق حلويات يُصنع بحب ودقة.
+                        </p>
+                        
+                        <p class="about-body-text">
+                            في قلب مدينة الخانكة، نلتزم في كافيه فطوطة بوضع معايير جديدة للضيافة. نختار حبوب البن بعناية فائقة، ونحضر الفواكه الطازجة يومياً، ونعتمد على أجود المكونات العالمية لنصنع عروضاً وحلويات مميزة تشعل الشغف وتسعد القلوب. نحن لا نقدم مجرد طعام ومشروبات، بل نوفر ملاذاً دافئاً تجمع فيه العائلات والأصدقاء لمشاركة أجمل الذكريات.
+                        </p>
+                        
+                        <div class="about-features">
+                            <div class="about-feat-item">
+                                <div class="feat-icon-wrapper">🌱</div>
+                                <div>
+                                    <h4>مكونات طبيعية 100%</h4>
+                                    <p>خالية من الألوان الاصطناعية والمواد الحافظة.</p>
+                                </div>
+                            </div>
+                            <div class="about-feat-item">
+                                <div class="feat-icon-wrapper">👑</div>
+                                <div>
+                                    <h4>خدمة ضيافة راقية</h4>
+                                    <p>فريقنا مدرب ليقدم لك أفضل خدمة تليق بك.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Side with Counter Widgets -->
+                    <div class="about-visual reveal-fade-right">
+                        <div class="about-image-wrapper">
+                            <img src="assets/drinks.png" alt="المشروبات اللذيذة في كافيه فطوطة" class="about-img" loading="lazy">
+                            <div class="about-badge-gold">
+                                <span class="badge-num">100%</span>
+                                <span class="badge-lbl">حب وشغف</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Counters Layout -->
+                        <div class="counters-grid">
+                            <div class="counter-card">
+                                <span class="counter-number">800+</span>
+                                <p class="counter-label">عميل سعيد</p>
+                            </div>
+                            <div class="counter-card">
+                                <span class="counter-number">5,000+</span>
+                                <p class="counter-label">كوب قهوة قدمناه</p>
+                            </div>
+                            <div class="counter-card">
+                                <span class="counter-number">4.8</span>
+                                <p class="counter-label">تقييم العملاء</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. Signature Experience Section -->
+        <section id="signature" class="signature-section section-padding">
+            <div class="signature-bg-ornament"></div>
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-subtitle">اللمسة الخاصة بنا</div>
+                    <h2 class="section-title">تجربة فطوطة الفريدة</h2>
+                    <p class="section-desc">أطباق ومشروبات حصرية ابتكرناها خصيصاً لتمنحك مذاقاً استثنائياً لن تجده في أي مكان آخر.</p>
+                </div>
+
+                <div class="grid-2-col gap-lg">
+                    
+                    <!-- Signature 1: Mini Pancakes Box -->
+                    <div class="signature-card reveal-fade-up">
+                        <div class="sig-badge">الأكثر طلباً ومبيعاً ⭐</div>
+                        <div class="sig-img-container">
+                            <img src="assets/pancakes-real.jpg" alt="ميني بان كيك علبة مشكلة" class="sig-img" loading="lazy">
+                        </div>
+                        <div class="sig-content">
+                            <h3>بوكس ميني بان كيك فطوطة</h3>
+                            <p class="sig-desc">
+                                وجبتنا الأسطورية الأشهر. علبة مليئة بقطع الميني بان كيك الهشة والطرية المغطاة بالكامل بأربعة أنواع صوص فاخرة: نوتيلا الحليب البلجيكية، زبدة الفستق الأخضر الغني، صوص اللوتس الدافئ، والشوكولاتة البيضاء مع بسكويت أوريو المطحون.
+                            </p>
+                            <ul class="sig-highlights">
+                                <li>✨ صلصات بلجيكية فاخرة 100%</li>
+                                <li>🥞 قطع ميني هشة ومخبوزة بانتظام</li>
+                                <li>🍫 مزيج رائع يرضي جميع أذواق العائلة</li>
+                            </ul>
+                            <div class="sig-footer">
+                                <span class="sig-price">35 EGP <small>سعر البداية</small></span>
+                                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D9%8Sub%20%D8%A8%D8%A7%D9%86%20%D9%83%D9%8A%D9%83%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2" class="btn btn-secondary" target="_blank">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Signature 2: Lotus Waffle -->
+                    <div class="signature-card reveal-fade-up">
+                        <div class="sig-badge theme-green">إبداع الوافل المميز 🧇</div>
+                        <div class="sig-img-container">
+                            <img src="assets/waffle-real.jpg" alt="وافل اللوتس اللذيذ" class="sig-img" loading="lazy">
+                        </div>
+                        <div class="sig-content">
+                            <h3>وافل فطوطة باللوتس والشوكولاتة البيضاء</h3>
+                            <p class="sig-desc">
+                                وافل بلجيكي مقرمش ومحمص بشكل مثالي، يقدم دافئاً ومغطى بخطوط سخية من زبدة اللوتس الأصلية وسيرب الشوكولاتة البيضاء الفاخرة، مع رشة سخية من بسكويت اللوتس المقرمش المطحون. تجربة غنية بالطاقة والدفء.
+                            </p>
+                            <ul class="sig-highlights">
+                                <li>✨ وافل محمص ومقرمش من الخارج طري من الداخل</li>
+                                <li>🧇 شعار فطوطة المميز للجودة العالية</li>
+                                <li>🍯 زبدة لوتس أصلية دافئة</li>
+                            </ul>
+                            <div class="sig-footer">
+                                <span class="sig-price">55 EGP <small>سعر خاص</small></span>
+                                <a href="https://wa.me/201100251208?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%81%D8%B7%D9%88%D8%B7%D9%87%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%88%D8%A7%D9%81%D9%84%20%D8%A7%D9%84%D9%84%D9%85%D8%AA%D8%B3%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2" class="btn btn-secondary" target="_blank">اطلب الوافل الآن</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. Menu Showcase Section -->
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <div class="section-subtitle">اختياراتنا الفاخرة</div>
+                    <h2 class="section-title">منيو فطوطة كافيه</h2>
+                    <p class="section-desc">تصفح قائمتنا الغنية بأفضل المشروبات والحلويات الساخنة والباردة المصنوعة خصيصاً لترضي ذوقك الرفيع.</p>
+                </div>
+
+                <!-- Category Filtering Tabs -->
+                <div class="menu-tabs-container">
+                    <button class="menu-tab-btn active" data-filter="all">الكل</button>
+                    <button class="menu-tab-btn" data-filter="hot-coffee">كوفى كورنر ☕</button>
+                    <button class="menu-tab-btn" data-filter="ice-coffee">آيس كوفي ❄️</button>
+                    <button class="menu-tab-btn" data-filter="juices">عصائر طبيعية 🍊</button>
+                    <button class="menu-tab-btn" data-filter="cocktails">كوكتيلات فريش 🍹</button>
+                    <button class="menu-tab-btn" data-filter="smoothies-yogurts">سموزي وزبادي 🍧</button>
+                    <button class="menu-tab-btn" data-filter="refreshment">الإنتعاش ⚡</button>
+                    <button class="menu-tab-btn" data-filter="pancakes">بان كيك 🥞</button>
+                </div>
+
+                <!-- Menu Search & Layout Switcher -->
+                <div class="menu-controls reveal-fade">
+                    <div class="menu-search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="menu-search" placeholder="ابحث عن مشروبك أو حلوى فطوطة المفضلة...">
+                    </div>
+                    
+                    <div class="menu-layout-toggle">
+                        <span class="toggle-label">طريقة العرض:</span>
+                        <div class="toggle-buttons">
+                            <button id="view-grid-btn" class="toggle-btn active" aria-label="عرض شبكة البطاقات">
+                                <span class="toggle-btn-icon">㗊</span>
+                                <span>شبكة بطاقات</span>
+                            </button>
+                            <button id="view-list-btn" class="toggle-btn" aria-label="عرض قائمة كلاسيكية">
+                                <span class="toggle-btn-icon">☰</span>
+                                <span>قائمة كلاسيكية</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Cards Grid -->
+                <div class="menu-grid" id="menu-grid">
+                    
+                    <!-- CATEGORY: HOT COFFEE -->
+                    <div class="menu-item-card" data-category="hot-coffee">
+                        <div class="menu-item-price">60 EGP</div>
+                        <div class="menu-item-details">
+                            <span class="menu-badge">مميز ⭐</span>
+                            <h3>اسبرسو فطوطة</h3>
+                            <p>خلطتنا السرية والفاخرة من حبوب البن الإيطالية المحمصة بدقة عالية لعشاق الإسبرسو المركز.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="اسبرسو فطوطة" data-price="60">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="hot-coffee">
+                        <div class="menu-item-price">20 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>قهوة تركي سنجل</h3>
+                            <p>بن تركي فاخر محضر على الرمال الساخنة بنكهة كلاسيكية غنية وقوام متناسق بوش مثالي.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة تركي سنجل" data-price="20">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="hot-coffee">
+                        <div class="menu-item-price">30 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>قهوة تركي دبل</h3>
+                            <p>جرعة مزدوجة من القهوة التركية الفاخرة للاستمتاع بتركيز أكبر ونكهة أصيلة تدوم طويلاً.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة تركي دبل" data-price="30">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="hot-coffee">
+                        <div class="menu-item-price">45 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>قهوة بندق</h3>
+                            <p>قهوة فرنسية ناعمة غنية بنكهة البندق الطبيعية الفاخرة لرائحة زكية ومذاق رائع.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="قهوة بندق" data-price="45">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="hot-coffee">
+                        <div class="menu-item-price">55 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>لاتيه لوتس</h3>
+                            <p>حليب مكثف دافئ مع طلقة إسبرسو وزبدة لوتس أصلية مغطاة بقطع البسكويت المقرمشة.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="لاتيه لوتس" data-price="55">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY: ICE COFFEE -->
+                    <div class="menu-item-card" data-category="ice-coffee">
+                        <div class="menu-item-price">100 EGP</div>
+                        <div class="menu-item-details">
+                            <span class="menu-badge">الأكثر فخامة ✨</span>
+                            <h3>آيس لاتيه تيراميسو</h3>
+                            <p>أعجوبة من القهوة الباردة الممزوجة بكريمة جبن التيراميسو الغنية، الكاكاو البلجيكي، والحليب البارد.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="آيس لاتيه تيراميسو" data-price="100">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="ice-coffee">
+                        <div class="menu-item-price">50 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>فرابيا كراميل</h3>
+                            <p>إسبرسو مثلج ومخفوق بالخلاط مع الكراميل والحليب الطازج، مغطى بطبقة كثيفة من الكريمة وسيرب الكراميل.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="فرابيا كراميل" data-price="50">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY: JUICES -->
+                    <div class="menu-item-card" data-category="juices">
+                        <div class="menu-item-price">35 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>عصير مانجو فريش</h3>
+                            <p>عصير غني وكثيف محضر من ثمار المانجو الطبيعية الطازجة 100% بدون إضافات.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="عصير مانجو فريش" data-price="35">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="juices">
+                        <div class="menu-item-price">35 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>ليمون بالنعناع فريش</h3>
+                            <p>عصير ليمون حامض طازج معسور مع أوراق النعناع الأخضر والثلج المجروش.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="ليمون بالنعناع فريش" data-price="35">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY: COCKTAILS -->
+                    <div class="menu-item-card" data-category="cocktails">
+                        <div class="menu-item-price">50 EGP</div>
+                        <div class="menu-item-details">
+                            <span class="menu-badge">الكوكتيل الأسطوري 🔥</span>
+                            <h3>كوكتيل فطوطة</h3>
+                            <p>مزيج رائع من العصائر الطبيعية: المانجو، الموز، الفراولة، الكيوي، البرتقال، والتوت البري اللذيذ.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="كوكتيل فطوطة" data-price="50">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <div class="menu-item-card" data-category="cocktails">
+                        <div class="menu-item-price">50 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>فطوطة اسبيشيال</h3>
+                            <p>كوكتيل فطوطة الفاخر مع قطع الفواكه الطازجة والقشطة والعسل والمكسرات المقرمشة.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="فطوطة اسبيشيال" data-price="50">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY: SMOOTHIES & YOGURTS -->
+                    <div class="menu-item-card" data-category="smoothies-yogurts">
+                        <div class="menu-item-price">60 EGP</div>
+                        <div class="menu-item-details">
+                            <span class="menu-badge">خاص بفطوطة ⭐</span>
+                            <h3>زبادي فطوطة</h3>
+                            <p>زبادي طبيعي مخفوق ومزين بالفواكه المتنوعة والعسل الجبلي الصافي والمكسرات.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="زبادي فطوطة" data-price="60">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORY: REFRESHMENT -->
+                    <div class="menu-item-card" data-category="refreshment">
+                        <div class="menu-item-price">45 EGP</div>
+                        <div class="menu-item-details">
+                            <h3>هاواي منعش</h3>
+                            <p>شراب منعش وبارد يتكون من النعناع الطازج، الصودا الفوارة، وعصير الأناناس الطبيعي.</p>
+                            <a href="#" class="menu-item-order btn-order-wa" data-item="هاواي" data-price="45">اطلب الآن</a>
+                        </div>
+                    </div>
+
+                    <li><a href="#menu">قائمة الطعام (المنيو)</a></li>
+                    <li><a href="#why-us">لماذا تختارنا</a></li>
+                    <li><a href="#gallery">معرض الصور</a></li>
+                    <li><a href="#contact">الموقع والاتصال</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Column -->
+            <div class="footer-col newsletter-col">
+                <h3>اشترك في عروضنا</h3>
+                <p>سجل بريدك الإلكتروني لتكون أول من يعرف بالخصومات والعروض الجديدة والحلويات الحصرية.</p>
+                <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('شكراً لاشتراكك في قائمة عروض فطوطة!'); this.reset();">
+                    <input type="email" required placeholder="بريدك الإلكتروني" aria-label="البريد الإلكتروني">
+                    <button type="submit">اشترك</button>
+                </form>
+            </div>
+
+        </div>
+        
+        <!-- Divider -->
+        <hr class="footer-divider">
+
+        <!-- Website Developed By (Ahmed Hosny Card) -->
+        <div class="container developer-section">
+            <div class="dev-card reveal-fade-up">
+                <div class="dev-badge-shine"></div>
+                <div class="dev-header">
+                    <div class="dev-avatar">AH</div>
+                    <div class="dev-title-block">
+                        <span class="dev-label">Website Developed By</span>
+                        <h4 class="dev-name">Ahmed Hosny</h4>
+                        <span class="dev-title">Professional Web Developer</span>
+                    </div>
+                    <div class="dev-badge">PRO DEV</div>
+                </div>
+                
+                <p class="dev-desc">
+                    مطور مواقع وتطبيقات ويب محترف متخصص في تصميم وتطوير مواقع المطاعم والكافيهات الفاخرة وزيادة المبيعات عبر تجارب مستخدم ذكية وسريعة.
+                </p>
+
+                <div class="dev-actions">
+                    <a href="https://wa.me/201029352884?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%ED%D9%85%D8%B3%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D9%8A%D8%A8" class="dev-btn dev-btn-whatsapp" target="_blank">
+                        <span>💬 راسل المطور عبر واتساب</span>
+                    </a>
+                    <a href="tel:01029352884" class="dev-btn dev-btn-call">
+                        <span>📞 اتصل بالمطور: 01029352884</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 كافيه فطوطة. جميع الحقوق محفوظة. تم التطوير بكل حب لصالح كافيه فطوطة.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
+

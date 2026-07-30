@@ -1,0 +1,425 @@
+Created At: 2026-07-11T03:14:22Z
+Completed At: 2026-07-11T03:14:22Z
+Total Bytes: 17213
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+/**
+ * Fatota Cafe - Interactive Website Scripts
+ * Developed By: Ahmed Hosny
+ * Date: 2026-06-17
+ */
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    // ==========================================================================
+    // 1. Preloader Animation
+    // ==========================================================================
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 600); // match CSS fade-out duration
+            }, 1000); // initial delay to show brand logo
+        });
+    }
+
+    // ==========================================================================
+    // 2. Sticky Navbar & Scroll Events
+    // ==========================================================================
+    const header = document.querySelector('.main-header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+
+    // Active Section Link Highlight on Scroll
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.desktop-nav a');
+
+    window.addEventListener('scroll', () => {
+        let currentSectionId = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 120; // offset for sticky header
+            const sectionHeight = section.offsetHeight;
+            if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                currentSectionId = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === `#${currentSectionId}`) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // ==========================================================================
+    // 3. Mobile Hamburger Menu Toggle
+    // ==========================================================================
+    const hamburgerBtn = document.getElementById('hamburger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const closeMobileBtn = document.getElementById('close-mobile-nav');
+    const mobileNavLinks = document.querySelectorAll('.mobile-links a');
+
+    function toggleMobileMenu() {
+        hamburgerBtn.classList.toggle('active');
+        mobileNav.classList.toggle('active');
+        document.body.classList.toggle('overflow-hidden'); // stop scrolling
+    }
+
+    if (hamburgerBtn && mobileNav) {
+        hamburgerBtn.addEventListener('click', toggleMobileMenu);
+        if (closeMobileBtn) {
+            closeMobileBtn.addEventListener('click', toggleMobileMenu);
+        }
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', toggleMobileMenu);
+        });
+    }
+
+    // ==========================================================================
+    // 4. Menu Filtering & Search System
+    // ==========================================================================
+    const menuTabButtons = document.querySelectorAll('.menu-tab-btn');
+    const menuItemCards = document.querySelectorAll('.menu-item-card');
+    const menuSearchInput = document.getElementById('menu-search');
+
+    function filterMenu() {
+        const query = menuSearchInput ? menuSearchInput.value.toLowerCase().trim() : '';
+        const activeTab = document.querySelector('.menu-tab-btn.active');
+        const filterValue = activeTab ? activeTab.getAttribute('data-filter') : 'all';
+
+        menuItemCards.forEach(card => {
+            const title = card.querySelector('h3').textContent.toLowerCase();
+            const desc = card.querySelector('p') ? card.querySelector('p').textContent.toLowerCase() : '';
+            const category = card.getAttribute('data-category');
+
+            const matchesSearch = query === '' || title.includes(query) || desc.includes(query);
+            const matchesCategory = filterValue === 'all' || category === filterValue;
+
+            if (matchesSearch && matchesCategory) {
+                card.classList.remove('hide');
+                card.classList.add('show');
+            } else {
+                card.classList.remove('show');
+                card.classList.add('hide');
+            }
+        });
+    }
+
+    menuTabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            menuTabButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            filterMenu();
+        });
+    });
+
+    if (menuSearchInput) {
+        menuSearchInput.addEventListener('input', filterMenu);
+    }
+
+    // ==========================================================================
+    // 5. Pancakes Portions/Price Dynamic Selector
+    // ==========================================================================
+    const pancakeSelects = document.querySelectorAll('.pancake-select');
+
+    pancakeSelects.forEach(select => {
+        select.addEventListener('change', (e) => {
+            const targetSelect = e.target;
+            const portionValue = targetSelect.value; // e.g. "15"
+            
+            // Extract attributes
+            const pricesMap = JSON.parse(targetSelect.getAttribute('data-prices')); // e.g. {"10":35, "15":50...}
+            const priceTargetId = targetSelect.getAttribute('data-price-target'); // e.g. "#price-nutella"
+            const btnTargetId = targetSelect.getAttribute('data-btn-target'); // e.g. "#btn-nutella"
+            const itemName = targetSelect.getAttribute('data-item-name'); // e.g. "بان كيك نوتيلا"
+
+            // Get selected price
+            const currentPrice = pricesMap[portionValue];
+
+            if (currentPrice) {
+                // Update price display on card
+                const priceBadge = document.querySelector(priceTargetId);
+                if (priceBadge) {
+                    priceBadge.textContent = `${currentPrice} EGP`;
+                }
+
+                // Update WhatsApp order button details
+                const orderBtn = document.querySelector(btnTargetId);
+                if (orderBtn) {
+                    orderBtn.setAttribute('data-item', `${itemName} - ${portionValue} قطعة`);
+                    orderBtn.setAttribute('data-price', currentPrice);
+                    updateWaLink(orderBtn); // Update the link natively
+                }
+            }
+        });
+    });
+
+    // ==========================================================================
+    // 6. WhatsApp Instant Order Link Generator
+    // ==========================================================================
+    const waBaseNumber = '201100251208'; // New Fatota WhatsApp
+    const orderWaButtons = document.querySelectorAll('.btn-order-wa');
+
+    function updateWaLink(button) {
+        const item = button.getAttribute('data-item');
+        const price = button.getAttribute('data-price');
+        
+        if (item && price) {
+            // Build custom Arabic message for WhatsApp ordering
+            const message = `مرحباً كافيه فطوطة 👋\nأريد طلب: *${item}*\nالسعر الإجمالي: *${price} EGP*\nيرجى تأكيد الاستلام وتجهيز الطلب. شكراً لكم!`;
+            const encodedText = encodeURIComponent(message);
+            
+            // Detect mobile platform (Android / iOS) to trigger deep link directly
+            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+            
+            if (isMobile) {
+                // Open WhatsApp application directly on mobile
+                button.href = `whatsapp://send?phone=${waBaseNumber}&text=${encodedText}`;
+            } else {
+                // Fallback to wa.me web redirect for desktop
+                button.href = `https://wa.me/${waBaseNumber}?text=${encodedText}`;
+            }
+            button.target = '_blank';
+        }
+    }
+
+    // Initialize all order links on page load
+    orderWaButtons.forEach(button => {
+        updateWaLink(button);
+    });
+
+    // ==========================================================================
+    // 7. Testimonial Slider (Touch & Swipe Support)
+    // ==========================================================================
+    const slider = document.getElementById('testimonial-slider');
+    const dots = document.querySelectorAll('.slider-dots .dot');
+    let currentSlide = 0;
+    const slideInterval = 5000; // 5 seconds autoplay
+    let autoplayTimer;
+
+    function goToSlide(index) {
+        if (!slider) return;
+        currentSlide = index;
+        
+        // Translate slider container
+        slider.style.transform = `translateX(${index * 100}%)`;
+        
+        // Update dots styling
+        dots.forEach((dot, idx) => {
+            if (idx === index) {
+                dot.classList.add('active');
+            } else {
+                dot.classList.remove('active');
+            }
+        });
+    }
+
+    function startAutoplay() {
+        if (!slider) return;
+        autoplayTimer = setInterval(() => {
+            let nextSlide = (currentSlide + 1) % dots.length;
+            goToSlide(nextSlide);
+        }, slideInterval);
+    }
+
+    function stopAutoplay() {
+        clearInterval(autoplayTimer);
+    }
+
+    // Init slider dots click handler
+    dots.forEach(dot => {
+        dot.addEventListener('click', (e) => {
+            const slideIndex = parseInt(e.target.getAttribute('data-slide'));
+            stopAutoplay();
+            goToSlide(slideIndex);
+            startAutoplay();
+        });
+    });
+
+    // Initialize Autoplay
+    startAutoplay();
+
+    // Swipe support variables
+    let startX = 0;
+    let endX = 0;
+
+    if (slider) {
+        slider.addEventListener('touchstart', (e) => {
+            startX = e.touches[0].clientX;
+            stopAutoplay();
+        }, { passive: true });
+
+        slider.addEventListener('touchend', (e) => {
+            endX = e.changedTouches[0].clientX;
+            handleSwipe();
+            startAutoplay();
+        }, { passive: true });
+    }
+
+    function handleSwipe() {
+        const threshold = 50; // swipe length threshold in pixels
+        if (startX - endX > threshold) {
+            // Swipe Left (Show next slide in RTL layout)
+            let prevSlide = (currentSlide - 1 + dots.length) % dots.length;
+            goToSlide(prevSlide);
+        } else if (endX - startX > threshold) {
+            // Swipe Right (Show previous slide in RTL layout)
+            let nextSlide = (currentSlide + 1) % dots.length;
+            goToSlide(nextSlide);
+        }
+    }
+
+
+
+    // ==========================================================================
+    // 9. Interactive Gallery Lightbox Modal
+    // ==========================================================================
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const lightbox = document.getElementById('gallery-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.querySelector('.lightbox-close');
+
+    if (galleryItems.length > 0 && lightbox) {
+        galleryItems.forEach(item => {
+            const zoomBtn = item.querySelector('.gallery-zoom-btn');
+            const img = item.querySelector('img');
+            const captionText = item.querySelector('h3').textContent;
+
+            // Open lightbox event
+            const openLightbox = () => {
+                lightbox.style.display = 'block';
+                lightboxImg.src = img.src;
+                lightboxCaption.textContent = captionText;
+                lightbox.setAttribute('aria-hidden', 'false');
+                document.body.classList.add('overflow-hidden');
+            };
+
+            if (zoomBtn) zoomBtn.addEventListener('click', openLightbox);
+            // Click anywhere on card (except if link handles it, but here it's fine)
+            item.addEventListener('click', (e) => {
+                if (e.target !== zoomBtn) openLightbox();
+            });
+        });
+
+        // Close lightbox event
+        const closeLightbox = () => {
+            lightbox.style.display = 'none';
+            lightbox.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('overflow-hidden');
+        };
+
+        if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+        
+        // Close on clicking overlay background
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox || e.target === lightboxClose) {
+                closeLightbox();
+            }
+        });
+
+        // Close on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lightbox.style.display === 'block') {
+                closeLightbox();
+            }
+        });
+    }
+
+    // ==========================================================================
+    // 10. Contact Form Submission via WhatsApp
+    // ==========================================================================
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('form-name').value.trim();
+            const message = document.getElementById('form-message').value.trim();
+
+            if (!name || !message) {
+                showFormStatus('يرجى ملء جميع الحقول المطلوبة.', 'error');
+                return;
+            }
+
+            // Build message string (without customer phone number since they contact via their WhatsApp account anyway)
+            const waMsg = `طلب تواصل جديد من موقع كافيه فطوطة 🌐\n\n👤 *الاسم الكريم:* ${name}\n💬 *الرسالة/الطلب:* \n${message}`;
+            const encodedWaMsg = encodeURIComponent(waMsg);
+            
+            // Detect mobile platform (Android / iOS) to trigger deep link directly
+            const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+            const redirectUrl = isMobile 
+                ? `whatsapp://send?phone=${waBaseNumber}&text=${encodedWaMsg}`
+                : `https://wa.me/${waBaseNumber}?text=${encodedWaMsg}`;
+
+            // Show success message and redirect
+            showFormStatus('جاري توجيهك إلى واتساب لإرسال رسالتك...', 'success');
+            
+            setTimeout(() => {
+                window.open(redirectUrl, '_blank');
+                contactForm.reset();
+                showFormStatus('تم الإرسال بنجاح! شكراً لتواصلك معنا.', 'success');
+            }, 1500);
+        });
+    }
+
+    function showFormStatus(text, type) {
+        if (!formStatus) return;
+        formStatus.textContent = text;
+        formStatus.className = `form-status ${type}`;
+    }
+
+    // ==========================================================================
+    // 11. Scroll Reveal Animations (Intersection Observer)
+    // ==========================================================================
+    const revealElements = document.querySelectorAll(
+        '.reveal-fade, .reveal-slide-up, .reveal-fade-left, .reveal-fade-right'
+    );
+
+    if (revealElements.length > 0) {
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Unobserve after animating once
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    }
+
+    // ==========================================================================
+    // 12. Menu Layout Switcher (Grid / Classic List View)
+    // ==========================================================================
+    const viewGridBtn = document.getElementById('view-grid-btn');
+    const viewListBtn = document.getElementById('view-list-btn');
+    const menuGrid = document.getElementById('menu-grid');
+
+    if (viewGridBtn && viewListBtn && menuGrid) {
+        viewGridBtn.addEventListener('click', () => {
+            viewGridBtn.classList.add('active');
+            viewListBtn.classList.remove('active');
+            menuGrid.classList.remove('list-view');
+        });
+
+        viewListBtn.addEventListener('click', () => {
+            viewListBtn.classList.add('active');
+            viewGridBtn.classList.remove('active');
+            menuGrid.classList.add('list-view');
+        });
+    }
+});
+
+The above content shows the entire, complete file contents of the requested file.
